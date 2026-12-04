@@ -896,6 +896,244 @@ window.PRODUCTS = [
     badge: "novo",
     color: "#c9a227",
     price: null
+  },
+  {
+    "id": "clear-cjj",
+    "image": "images/clear-cjj.jpg",
+    "name": "Clear CJJ Bebida Fresca",
+    "form": "Bebida sólida",
+    "category": "digestao",
+    "spec": "3,5 g × 6 ou 4 saquetas",
+    "ingredients": "Pó de broto de cevada, peptídeo de albumina, ervas taraxaci e cirsii, alcaçuz e frutos",
+    "overview": "Bebida sólida em saquetas.",
+    "benefits": [],
+    "usage": [
+      "Consulte a embalagem para instruções de utilização."
+    ],
+    "badge": null,
+    "color": "#1e6b3a",
+    "price": null
+  },
+  {
+    "id": "po-medula",
+    "image": "images/po-medula.jpg",
+    "name": "Pó Composto de Medula",
+    "form": "Pó",
+    "category": "vitaminas",
+    "spec": "15 g por saqueta",
+    "ingredients": "Proteína de amendoim, milho, arroz, proteína de soja, cálcio, lecitina de soja, pó de medula e ginseng",
+    "overview": "Pó composto com proteínas e minerais.",
+    "benefits": [],
+    "usage": [
+      "Contém amendoim e soja. Consulte a embalagem para instruções de utilização."
+    ],
+    "badge": null,
+    "color": "#1e6b3a",
+    "price": null
+  },
+  {
+    "id": "cordyceps-plus",
+    "image": "images/cordyceps-plus.jpg",
+    "name": "Cápsulas Cordyceps Plus",
+    "form": "Cápsulas",
+    "category": "imunidade",
+    "spec": "500 mg × 60 cápsulas",
+    "ingredients": "Cordyceps sinensis mycelium e extrato de ginseng vermelho",
+    "overview": "Suplemento em cápsulas com cordyceps e ginseng.",
+    "benefits": [],
+    "usage": [
+      "Consulte a embalagem para instruções de utilização."
+    ],
+    "badge": null,
+    "color": "#1e6b3a",
+    "price": null
+  },
+  {
+    "id": "calcio-composto",
+    "image": "images/calcio-composto.jpg",
+    "name": "Pó de Nutriente de Cálcio Composto",
+    "form": "Pó",
+    "category": "vitaminas",
+    "spec": "10 g × 10 saquetas",
+    "ingredients": "Leite em pó desnatado, cálcio, peptídeos de colagénio de peixe, hialuronato de sódio e vitaminas",
+    "overview": "Pó nutritivo com cálcio, vitaminas e colagénio de peixe.",
+    "benefits": [],
+    "usage": [
+      "Contém leite e peixe. Consulte a embalagem para instruções de utilização."
+    ],
+    "badge": null,
+    "color": "#1e6b3a",
+    "price": null
+  },
+  {
+    "id": "calcio-acucar",
+    "image": "images/calcio-acucar.jpg",
+    "name": "Cálcio Composto com Suporte de Açúcar no Sangue",
+    "form": "Pó",
+    "category": "vitaminas",
+    "spec": "10 g × 10 saquetas",
+    "ingredients": "Leite em pó desnatado, cálcio, colagénio de peixe, hialuronato de sódio, vitaminas e abóbora em pó",
+    "overview": "Pó nutritivo com cálcio, vitaminas e colagénio de peixe.",
+    "benefits": [],
+    "usage": [
+      "Contém leite e peixe. Consulte um profissional de saúde se tiver diabetes; não substitui tratamento."
+    ],
+    "badge": null,
+    "color": "#1e6b3a",
+    "price": null
+  },
+  {
+    "id": "calcio-criancas",
+    "image": "images/calcio-criancas.jpg",
+    "name": "Cálcio Composto para Crianças",
+    "form": "Pó",
+    "category": "vitaminas",
+    "spec": "10 g × 10 saquetas",
+    "ingredients": "Leite em pó, cálcio, arroz, gema em pó, colagénio de peixe, vitaminas e minerais",
+    "overview": "Pó nutritivo com cálcio e vitaminas para crianças.",
+    "benefits": [],
+    "usage": [
+      "Contém leite, ovo e peixe. Consulte um profissional de saúde antes de usar em crianças."
+    ],
+    "badge": null,
+    "color": "#1e6b3a",
+    "price": null
+  },
+  {
+    "id": "calcio-capsulas",
+    "image": "images/calcio-capsulas.jpg",
+    "name": "Cálcio em Cápsulas",
+    "form": "Cápsulas",
+    "category": "vitaminas",
+    "spec": "1000 mg × 100 cápsulas",
+    "ingredients": "Carbonato de cálcio, vitamina D e óleo de soja",
+    "overview": "Suplemento de cálcio e vitamina D em cápsulas.",
+    "benefits": [],
+    "usage": [
+      "Contém soja. Consulte a embalagem para instruções de utilização."
+    ],
+    "badge": null,
+    "color": "#1e6b3a",
+    "price": null
+  },
+  {
+    "id": "quitosana",
+    "image": "images/quitosana.jpg",
+    "name": "Cápsula Quitosana",
+    "form": "Cápsulas",
+    "category": "peso",
+    "spec": "400 mg × 60 cápsulas",
+    "ingredients": "Quitosana",
+    "overview": "Suplemento de quitosana em cápsulas.",
+    "benefits": [],
+    "usage": [
+      "Consulte um profissional de saúde antes de usar, sobretudo se tomar medicamentos ou tiver alergias."
+    ],
+    "badge": null,
+    "color": "#1e6b3a",
+    "price": null
+  },
+  {
+    "id": "a-power",
+    "image": "images/a-power.jpg",
+    "name": "Cápsulas A-Power",
+    "form": "Cápsulas",
+    "category": "imunidade",
+    "spec": "360 mg × 60 cápsulas",
+    "ingredients": "Esporos de Ganoderma lucidum, astrágalo, madressilva japonesa e ginseng vermelho",
+    "overview": "Suplemento em cápsulas com extratos de plantas e cogumelo.",
+    "benefits": [],
+    "usage": [
+      "Consulte a embalagem e um profissional de saúde antes de usar."
+    ],
+    "badge": null,
+    "color": "#1e6b3a",
+    "price": null
+  },
+  {
+    "id": "arthropower",
+    "image": "images/arthropower.jpg",
+    "name": "Cápsulas Arthropower",
+    "form": "Cápsulas",
+    "category": "outros",
+    "spec": "500 mg × 60 cápsulas",
+    "ingredients": "Rhizoma drynariae, rhizoma atractylodis, carbonato de cálcio precipitado e extrato de astrágalo",
+    "overview": "Suplemento em cápsulas com extratos de plantas e cálcio.",
+    "benefits": [],
+    "usage": [
+      "Consulte a embalagem e um profissional de saúde antes de usar."
+    ],
+    "badge": null,
+    "color": "#1e6b3a",
+    "price": null
+  },
+  {
+    "id": "adesivo-ossos",
+    "image": "images/adesivo-ossos.jpg",
+    "name": "Adesivo para Cuidados dos Ossos",
+    "form": "Adesivo",
+    "category": "outros",
+    "spec": "10 peças por saco",
+    "ingredients": "Mistura de ingredientes botânicos; consulte a embalagem",
+    "overview": "Adesivo de aplicação externa.",
+    "benefits": [],
+    "usage": [
+      "Aplicar apenas em pele limpa e intacta; consulte a embalagem."
+    ],
+    "badge": null,
+    "color": "#1e6b3a",
+    "price": null
+  },
+  {
+    "id": "beta-caroteno-licopeno",
+    "image": "images/beta-caroteno-licopeno.jpg",
+    "name": "Cápsulas B-Caroteno & Licopeno",
+    "form": "Cápsulas",
+    "category": "vitaminas",
+    "spec": "500 mg × 60 cápsulas",
+    "ingredients": "Pó de cenoura, betacaroteno e licopeno",
+    "overview": "Suplemento com betacaroteno e licopeno.",
+    "benefits": [],
+    "usage": [
+      "Consulte a embalagem para instruções de utilização."
+    ],
+    "badge": null,
+    "color": "#1e6b3a",
+    "price": null
+  },
+  {
+    "id": "aloe-vera",
+    "image": "images/aloe-vera.jpg",
+    "name": "Cápsulas Aloé Vera",
+    "form": "Cápsulas",
+    "category": "digestao",
+    "spec": "500 mg × 60 cápsulas",
+    "ingredients": "Pó de aloé vera, extrato de semente de uva e vitamina E",
+    "overview": "Suplemento em cápsulas com aloé vera e vitamina E.",
+    "benefits": [],
+    "usage": [
+      "Consulte a embalagem e um profissional de saúde antes de usar."
+    ],
+    "badge": null,
+    "color": "#1e6b3a",
+    "price": null
+  },
+  {
+    "id": "ansiedade-estresse",
+    "image": "images/ansiedade-estresse.jpg",
+    "name": "Cápsula para Alívio de Ansiedade e Estresse",
+    "form": "Cápsulas",
+    "category": "outros",
+    "spec": "500 mg × 60 cápsulas",
+    "ingredients": "GABA, extratos de ashwagandha, eleuterococo, semente de jujuba, jiaogulan, açafrão e vitamina B6",
+    "overview": "Suplemento com ingredientes botânicos, GABA e vitamina B6.",
+    "benefits": [],
+    "usage": [
+      "Consulte um profissional de saúde antes de usar, sobretudo se tomar medicamentos."
+    ],
+    "badge": null,
+    "color": "#1e6b3a",
+    "price": null
   }
 ];
 
