@@ -356,3 +356,6 @@ button{font:inherit;cursor:pointer}
 @media (min-width:1180px){
   .product-grid{grid-template-columns:repeat(4,1fr)}
 }
+
+/* Identify generated packaging clearly, without implying it is a product photo. */
+.illustration-note{font-size:.75rem;color:#526657;margin:.25rem 0 .5rem}
