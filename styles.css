@@ -179,6 +179,11 @@ button{font:inherit;cursor:pointer}
   background:linear-gradient(180deg,#f2f7ec 0%,#fff 100%);
 }
 .product-visual .bottle{width:92px}
+.product-visual img{height:150px;max-width:100%;object-fit:contain}
+.hero-bottles img{height:150px;object-fit:contain;filter:drop-shadow(0 14px 18px rgba(20,53,31,.18))}
+.hero-bottles img:nth-child(2){height:180px}
+.cart-item img{width:56px;height:64px;object-fit:contain;flex:0 0 auto}
+.modal-visual img{height:230px;max-width:100%;object-fit:contain}
 .badge{
   position:absolute;top:12px;left:12px;font-size:.7rem;font-weight:800;letter-spacing:.05em;
   padding:5px 10px;border-radius:999px;text-transform:uppercase;
