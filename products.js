@@ -13,6 +13,7 @@
 window.PRODUCTS = [
   {
     id: "vitamina-d3",
+    image: "images/vitamina-d3.jpg",
     name: "Cápsula de Vitamina D3",
     form: "Cápsulas",
     category: "vitaminas",
@@ -27,6 +28,7 @@ window.PRODUCTS = [
   },
   {
     id: "vitamina-e",
+    image: "images/vitamina-e.jpg",
     name: "Cápsula de Vitamina E",
     form: "Cápsulas",
     category: "vitaminas",
@@ -47,6 +49,7 @@ window.PRODUCTS = [
   },
   {
     id: "wake-jqq",
+    image: "images/wake-jqq.jpg",
     name: "Wake JQQ Bebida Fresca",
     form: "Bebida sólida",
     category: "figado",
@@ -71,6 +74,7 @@ window.PRODUCTS = [
   },
   {
     id: "zinco",
+    image: "images/zinco.jpg",
     name: "Comprimidos de Zinco (Adultos)",
     form: "Comprimidos",
     category: "vitaminas",
@@ -95,6 +99,7 @@ window.PRODUCTS = [
   },
   {
     id: "vigpower",
+    image: "images/vigpower.jpg",
     name: "Cápsulas Vigpower",
     form: "Cápsulas",
     category: "homem",
@@ -116,6 +121,7 @@ window.PRODUCTS = [
   },
   {
     id: "vitamina-c",
+    image: "images/vitamina-c.jpg",
     name: "Comprimidos de Vitamina C",
     form: "Comprimidos",
     category: "vitaminas",
@@ -139,6 +145,7 @@ window.PRODUCTS = [
   },
   {
     id: "pilulas-limpeza-utero",
+    image: "images/pilulas-limpeza-utero.jpg",
     name: "Pílulas de Limpeza de Útero",
     form: "Pílulas",
     category: "mulher",
@@ -157,6 +164,7 @@ window.PRODUCTS = [
   },
   {
     id: "spirulina-plus",
+    image: "images/spirulina-plus.jpg",
     name: "Cápsulas Spirulina Plus",
     form: "Cápsulas",
     category: "imunidade",
@@ -181,6 +189,7 @@ window.PRODUCTS = [
   },
   {
     id: "super-coq10",
+    image: "images/super-coq10.jpg",
     name: "Cápsulas Super CoQ-10",
     form: "Cápsulas",
     category: "coracao",
@@ -204,6 +213,7 @@ window.PRODUCTS = [
   },
   {
     id: "emagrecimento",
+    image: "images/emagrecimento.jpg",
     name: "Cápsula de Emagrecimento",
     form: "Cápsulas",
     category: "peso",
@@ -223,6 +233,7 @@ window.PRODUCTS = [
   },
   {
     id: "soy-power",
+    image: "images/soy-power.jpg",
     name: "Soy Power — Cápsula de Poder da Soja",
     form: "Cápsulas",
     category: "mulher",
@@ -248,6 +259,7 @@ window.PRODUCTS = [
   },
   {
     id: "prostata",
+    image: "images/prostata.jpg",
     name: "Cápsulas dos Cuidados da Próstata",
     form: "Cápsulas",
     category: "homem",
@@ -270,6 +282,7 @@ window.PRODUCTS = [
   },
   {
     id: "proteina-po",
+    image: "images/proteina-po.jpg",
     name: "Proteína em Pó",
     form: "Pó",
     category: "peso",
@@ -292,6 +305,7 @@ window.PRODUCTS = [
   },
   {
     id: "geleia-real",
+    image: "images/geleia-real.jpg",
     name: "Cápsulas de Geléia Real",
     form: "Cápsulas",
     category: "imunidade",
@@ -317,6 +331,7 @@ window.PRODUCTS = [
   },
   {
     id: "selenio",
+    image: "images/selenio.jpg",
     name: "Cápsulas Se (Adultos)",
     form: "Comprimidos",
     category: "vitaminas",
@@ -338,6 +353,7 @@ window.PRODUCTS = [
   },
   {
     id: "polen-pinheiro",
+    image: "images/polen-pinheiro.jpg",
     name: "Comprimidos Mastigáveis de Pólen de Pinheiro",
     form: "Comprimidos",
     category: "imunidade",
@@ -362,6 +378,7 @@ window.PRODUCTS = [
   },
   {
     id: "propolis-plus",
+    image: "images/propolis-plus.jpg",
     name: "Cápsulas Própolis Plus",
     form: "Cápsulas",
     category: "imunidade",
@@ -380,6 +397,7 @@ window.PRODUCTS = [
   },
   {
     id: "malapower",
+    image: "images/malapower.jpg",
     name: "Cápsulas Malapower",
     form: "Cápsulas",
     category: "outros",
@@ -398,6 +416,7 @@ window.PRODUCTS = [
   },
   {
     id: "multivitaminicos",
+    image: "images/multivitaminicos.jpg",
     name: "Comprimidos Multivitamínicos",
     form: "Comprimidos",
     category: "vitaminas",
@@ -415,6 +434,7 @@ window.PRODUCTS = [
   },
   {
     id: "nmn-longevidade",
+    image: "images/nmn-longevidade.jpg",
     name: "Cápsulas de Longevidade NMN",
     form: "Cápsulas",
     category: "imunidade",
@@ -437,6 +457,7 @@ window.PRODUCTS = [
   },
   {
     id: "parasitas",
+    image: "images/parasitas.jpg",
     name: "Cápsulas para Parasitas",
     form: "Cápsulas",
     category: "outros",
@@ -456,6 +477,7 @@ window.PRODUCTS = [
   },
   {
     id: "rins-homem",
+    image: "images/rins-homem.jpg",
     name: "Cápsulas de Tonificação de Rins (Homem)",
     form: "Cápsulas",
     category: "homem",
@@ -478,6 +500,7 @@ window.PRODUCTS = [
   },
   {
     id: "rins-mulher",
+    image: "images/rins-mulher.jpg",
     name: "Cápsulas de Tonificação de Rins (Mulheres)",
     form: "Cápsulas",
     category: "mulher",
@@ -503,6 +526,7 @@ window.PRODUCTS = [
   },
   {
     id: "lecitina",
+    image: "images/lecitina.jpg",
     name: "Cápsulas Lecitina",
     form: "Cápsulas",
     category: "coracao",
@@ -529,6 +553,7 @@ window.PRODUCTS = [
   },
   {
     id: "livergen",
+    image: "images/livergen.jpg",
     name: "Cápsulas LiverGen",
     form: "Cápsulas",
     category: "figado",
@@ -554,6 +579,7 @@ window.PRODUCTS = [
   },
   {
     id: "glucoblock",
+    image: "images/glucoblock.jpg",
     name: "Cápsulas GlucoBlock",
     form: "Cápsulas",
     category: "peso",
@@ -572,6 +598,7 @@ window.PRODUCTS = [
   },
   {
     id: "opc-uva",
+    image: "images/opc-uva.jpg",
     name: "Extrato de Sementes de Uva e Cápsula (OPC)",
     form: "Cápsulas",
     category: "imunidade",
@@ -593,6 +620,7 @@ window.PRODUCTS = [
   },
   {
     id: "hepatsure",
+    image: "images/hepatsure.jpg",
     name: "Cápsulas HepatSure",
     form: "Cápsulas",
     category: "figado",
@@ -617,6 +645,7 @@ window.PRODUCTS = [
   },
   {
     id: "jinpure",
+    image: "images/jinpure.jpg",
     name: "Cápsula JinPure",
     form: "Cápsulas",
     category: "respiratorio",
@@ -639,6 +668,7 @@ window.PRODUCTS = [
   },
   {
     id: "ginkgo-biloba",
+    image: "images/ginkgo-biloba.jpg",
     name: "Cápsulas Ginkgo Biloba",
     form: "Cápsulas",
     category: "coracao",
@@ -663,6 +693,7 @@ window.PRODUCTS = [
   },
   {
     id: "ginseng-rhs",
+    image: "images/ginseng-rhs.jpg",
     name: "Cápsulas Ginseng RHS",
     form: "Cápsulas",
     category: "energia",
@@ -685,6 +716,7 @@ window.PRODUCTS = [
   },
   {
     id: "saude-gastrica",
+    image: "images/saude-gastrica.jpg",
     name: "Comprimido de Saúde Gástrica",
     form: "Comprimidos",
     category: "digestao",
@@ -709,6 +741,7 @@ window.PRODUCTS = [
   },
   {
     id: "cafe-ganoderma",
+    image: "images/cafe-ganoderma.jpg",
     name: "Café Ganoderma",
     form: "Bebida sólida",
     category: "energia",
@@ -729,6 +762,7 @@ window.PRODUCTS = [
   },
   {
     id: "ganoderma-plus",
+    image: "images/ganoderma-plus.jpg",
     name: "Cápsulas Ganoderma Plus",
     form: "Cápsulas",
     category: "imunidade",
@@ -753,6 +787,7 @@ window.PRODUCTS = [
   },
   {
     id: "oleo-alho",
+    image: "images/oleo-alho.jpg",
     name: "Cápsulas de Óleo de Alho",
     form: "Cápsulas",
     category: "coracao",
@@ -777,6 +812,7 @@ window.PRODUCTS = [
   },
   {
     id: "danshen-combo",
+    image: "images/danshen-combo.jpg",
     name: "Cápsulas Danshen Combo",
     form: "Cápsulas",
     category: "coracao",
@@ -795,6 +831,7 @@ window.PRODUCTS = [
   },
   {
     id: "oleo-peixe",
+    image: "images/oleo-peixe.jpg",
     name: "Cápsulas de Óleo de Peixe do Alto Mar",
     form: "Cápsulas",
     category: "coracao",
@@ -818,6 +855,7 @@ window.PRODUCTS = [
   },
   {
     id: "detox-pad",
+    image: "images/detox-pad.jpg",
     name: "Penso de Desintoxicação (Detox Pad)",
     form: "Penso",
     category: "figado",
@@ -836,6 +874,7 @@ window.PRODUCTS = [
   },
   {
     id: "bebida-energetica",
+    image: "images/bebida-energetica.jpg",
     name: "Bebida Energética (Bebida Sólida)",
     form: "Bebida sólida",
     category: "energia",

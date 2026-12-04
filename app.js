@@ -78,6 +78,15 @@
       "</svg>";
   }
 
+  /* Foto real do produto (se houver) ou desenho SVG de reserva */
+  function visualHTML(p, cls) {
+    if (p && p.image) {
+      return '<img class="' + (cls || "product-img") + '" src="' + esc(p.image) +
+        '" alt="' + esc(p.name) + '" loading="lazy">';
+    }
+    return bottleSVG(p ? p.color : null);
+  }
+
   function badgeHTML(p) {
     if (!p.badge) return "";
     var label = p.badge === "bestseller" ? "Mais vendido" : (p.badge === "novo" ? "Novo" : p.badge);
@@ -140,7 +149,7 @@
     if (!box) return;
     var picks = PRODUCTS.filter(function (p) { return p.badge === "bestseller"; }).slice(0, 3);
     if (picks.length < 3) picks = picks.concat(PRODUCTS.slice(0, 3 - picks.length));
-    box.innerHTML = picks.map(function (p) { return bottleSVG(p.color); }).join("");
+    box.innerHTML = picks.map(function (p) { return visualHTML(p, "hero-img"); }).join("");
   }
 
   /* ---------- Categorias ---------- */
@@ -209,7 +218,7 @@
       '<div class="product-visual">' + badgeHTML(p) +
         '<button class="fav-btn" data-fav="' + esc(p.id) + '" aria-pressed="' + fav +
         '" aria-label="Guardar favorito">♥</button>' +
-        bottleSVG(p.color) +
+        visualHTML(p) +
       "</div>" +
       '<div class="product-body">' +
         '<div class="product-meta"><span class="tag">' + esc(catLabel(p.category)) + '</span>' +
@@ -299,7 +308,7 @@
     body.innerHTML = ids.map(function (id) {
       var p = byId[id]; if (!p) return "";
       var q = state.cart[id];
-      return '<div class="cart-item">' + bottleSVG(p.color) +
+      return '<div class="cart-item">' + visualHTML(p, "cart-img") +
         '<div class="cart-item-info"><strong>' + esc(p.name) + "</strong>" +
         "<span>" + esc(p.spec || "") + " · " + esc(formatPrice(p.price)) + "</span>" +
         '<div class="qty-row"><button data-dec="' + esc(id) + '" aria-label="Diminuir">−</button>' +
@@ -345,7 +354,7 @@
     var shareUrl = CONFIG.siteUrl + "#produto-" + encodeURIComponent(id);
     body.innerHTML =
       '<div class="modal-grid">' +
-        '<div class="modal-visual">' + bottleSVG(p.color, true) + "</div>" +
+        '<div class="modal-visual">' + visualHTML(p, "modal-img") + "</div>" +
         "<div>" +
           '<div class="product-meta"><span class="tag">' + esc(catLabel(p.category)) + '</span>' +
           '<span class="tag tag-form">' + esc(p.form || "") + "</span></div>" +
