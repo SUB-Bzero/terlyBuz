@@ -427,6 +427,12 @@
     if (year) year.textContent = new Date().getFullYear();
 
     var st = $("#searchToggle"), sb = $("#searchBar"), si = $("#searchInput");
+    function closeSearch() {
+      if (sb && !sb.hidden) {
+        sb.hidden = true;
+        if (st) st.setAttribute("aria-expanded", "false");
+      }
+    }
     if (st && sb) st.addEventListener("click", function () {
       var open = sb.hidden;
       sb.hidden = !open;
@@ -436,6 +442,17 @@
     if (si) si.addEventListener("input", function () {
       state.query = si.value;
       renderProducts();
+    });
+    if (si) si.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        closeSearch();
+        var target = $("#produtos");
+        if (target) target.scrollIntoView({ behavior: "smooth" });
+      }
+    });
+    document.addEventListener("click", function (e) {
+      if (sb && !sb.hidden && !e.target.closest(".site-header")) closeSearch();
     });
 
     var mb = $("#menuBtn"), mn = $("#mobileNav");
@@ -478,7 +495,7 @@
     if (mbd) mbd.addEventListener("click", function (e) { if (e.target === mbd) closeModal(); });
 
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") { closeModal(); closeCart(); }
+      if (e.key === "Escape") { closeModal(); closeCart(); closeSearch(); }
     });
   }
 
