@@ -392,7 +392,7 @@
   function shareProduct(id) {
     var p = byId[id]; if (!p) return;
     var url = CONFIG.siteUrl + "#produto-" + encodeURIComponent(id);
-    var data = { title: p.name, text: p.name + " — Distribuidor de produtos Green World em Angola", url: url };
+    var data = { title: p.name, text: p.name + " — Produtos Green World", url: url };
     if (navigator.share) {
       navigator.share(data).catch(function () { /* cancelado */ });
     } else if (navigator.clipboard) {
