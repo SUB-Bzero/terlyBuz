@@ -12,7 +12,7 @@
   var CONFIG = {
     whatsapp: "244933282146", // Angola — WhatsApp da loja
     currency: "Kz",
-    siteUrl: "https://www.seudominio.com/",
+    siteUrl: "https://terlybuz.vercel.app/",
     gtmId: "",
     ga4Id: "",
     metaPixelId: "",
