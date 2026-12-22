@@ -579,3 +579,10 @@ a{color:#31583a}
   .product-grid .product-actions .btn,.catalog-group-products .product-actions .btn{min-height:42px;padding:8px 4px;font-size:.78rem}
   .product-grid .fav-btn,.catalog-group-products .fav-btn{width:32px;height:32px}
 }
+
+/* Do not display generated lookalike packages where no verified photo exists. */
+.product-image-placeholder{display:flex;flex:0 0 auto;width:100%;height:245px;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#fff;color:#667366;text-align:center}
+.product-image-placeholder svg{width:54px;height:44px;fill:none;stroke:#9aa99a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.product-image-placeholder small{font-size:.82rem}
+@media(max-width:900px){.product-image-placeholder{height:198px}}
+@media(max-width:639px){.product-image-placeholder{height:158px}.product-image-placeholder small{font-size:.72rem}}

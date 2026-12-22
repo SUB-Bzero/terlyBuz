@@ -24,8 +24,8 @@
 <meta name="twitter:image" content="https://terlybuz.vercel.app/images/social-cover.jpg">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="styles.css?v=202612-cartoes-referencia" as="style">
-<link rel="stylesheet" href="styles.css?v=202612-cartoes-referencia">
+<link rel="preload" href="styles.css?v=202612-fotos-verificadas" as="style">
+<link rel="stylesheet" href="styles.css?v=202612-fotos-verificadas">
 
 <!-- ============================================================
      TRACKING (opcional — preencha os IDs em app.js > CONFIG)
@@ -140,32 +140,15 @@
     </div>
   </section>
 
-  <!-- DESTAQUES -->
-  <section class="section section-alt" id="destaques">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">02 / SELEÇÃO GREEN WORLD</p>
-        <h2>Um bom lugar para <em>começar.</em></h2>
-        <p>Uma seleção do nosso catálogo, à sua espera.</p>
-      </div>
-      <div class="product-grid" id="featuredGrid"></div>
-    </div>
-  </section>
-
   <!-- CATÁLOGO -->
   <section class="section" id="produtos">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">03 / CATÁLOGO COMPLETO</p>
+        <p class="eyebrow">02 / CATÁLOGO COMPLETO</p>
         <h2>Encontre o seu <em>produto.</em></h2>
         <p id="resultCount" role="status"></p>
       </div>
 
-      <div class="catalog-help">
-        <label for="catalogSearch">Pesquisar produtos</label>
-        <p id="catalogSearchHelp">Escreva o nome do produto ou escolha uma categoria abaixo.</p>
-        <input id="catalogSearch" type="search" placeholder="Ex.: vitamina, chá ou spirulina" autocomplete="off" aria-describedby="catalogSearchHelp">
-      </div>
       <div class="toolbar">
         <div class="category-picker" role="group" aria-labelledby="categoryPickerTitle">
           <h3 id="categoryPickerTitle">Escolha uma categoria</h3>
@@ -183,6 +166,11 @@
         </div>
       </div>
 
+      <div class="catalog-help">
+        <label for="catalogSearch">Pesquisar produtos</label>
+        <p id="catalogSearchHelp">Escreva o nome do produto ou escolha uma categoria abaixo.</p>
+        <input id="catalogSearch" type="search" placeholder="Ex.: vitamina, chá ou spirulina" autocomplete="off" aria-describedby="catalogSearchHelp">
+      </div>
       <div class="product-grid" id="productGrid"></div>
       <div class="empty-state" id="emptyState" hidden>
         <p class="empty-icon">🔎</p>
@@ -190,6 +178,18 @@
         <p>Tente outra palavra ou limpe os filtros.</p>
         <button class="btn btn-primary" id="clearFilters">Limpar filtros</button>
       </div>
+    </div>
+  </section>
+
+  <!-- DESTAQUES -->
+  <section class="section section-alt" id="destaques">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">03 / SELEÇÃO GREEN WORLD</p>
+        <h2>Um bom lugar para <em>começar.</em></h2>
+        <p>Uma seleção do nosso catálogo, à sua espera.</p>
+      </div>
+      <div class="product-grid" id="featuredGrid"></div>
     </div>
   </section>
 
@@ -328,7 +328,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-<script src="products.js?v=202612-detalhes" defer></script>
-<script src="app.js?v=202612-cartoes-referencia" defer></script>
+<script src="products.js?v=202612-fotos-verificadas" defer></script>
+<script src="app.js?v=202612-fotos-verificadas" defer></script>
 </body>
 </html>

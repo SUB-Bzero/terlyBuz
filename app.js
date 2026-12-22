@@ -80,6 +80,9 @@
 
   /* Foto real do produto (se houver) ou desenho SVG de reserva */
   function visualHTML(p, cls) {
+    if (p && p.imageUnavailable) {
+      return '<div class="product-image-placeholder" role="img" aria-label="Fotografia real do produto ainda não disponível"><svg aria-hidden="true" viewBox="0 0 56 44"><rect x="2" y="2" width="52" height="40" rx="4"/><circle cx="38" cy="15" r="4"/><path d="M7 35l13-13 8 8 6-6 15 11"/></svg><small>Foto real não disponível</small></div>';
+    }
     if (p && p.image) {
       return '<img class="' + (cls || "product-img") + '" src="' + esc(p.image) +
         '" alt="' + esc(p.name + (p.illustrative ? ' — imagem ilustrativa gerada por IA' : '')) + '"' +
