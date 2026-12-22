@@ -882,8 +882,7 @@ window.PRODUCTS = [
   },
   {
     "id": "arthropower",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-arthropower_81952d46-afc5-4cf4-bc75-c46083ce1cdf.jpg?v=1797575038",
-    "fallbackImage": "images/en-arthropower.jpg",
+    "image": "images/arthropower-original.png",
     "referenceImage": true,
     "name": "Cápsulas Arthropower",
     "form": "Cápsulas",
