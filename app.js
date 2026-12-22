@@ -421,6 +421,7 @@
           (p.sensitive ? '<p class="sensitive-note">⚠️ Produto para uma condição de saúde específica. Fale connosco no WhatsApp antes de comprar — não fazemos promessas de cura.</p>' : "") +
           "<h3>Sobre este produto</h3><p>" + esc(p.overview || "") + "</p>" +
           "<h3>Ingredientes</h3><p class=\"ingredients\">" + esc(p.ingredients || "—") + "</p>" +
+          '<p class="ingredient-note">Informações do catálogo; confirme a composição no rótulo, especialmente em caso de alergias.</p>' +
           ((p.benefits && p.benefits.length) ? "<h3>Benefícios</h3><ul>" + p.benefits.map(function (b) { return "<li>" + esc(b) + "</li>"; }).join("") + "</ul>" : "") +
           ((p.usage && p.usage.length) ? "<h3>Como usar</h3><ul>" + p.usage.map(function (u) { return "<li>" + esc(u) + "</li>"; }).join("") + "</ul>" : "") +
           '<div class="modal-actions">' +

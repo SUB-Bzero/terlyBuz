@@ -384,3 +384,6 @@ body{font-family:Arial,Helvetica,sans-serif;letter-spacing:.005em;background:#fb
 .catalog-group-heading h3{margin:0;font-family:Georgia,serif;font-size:clamp(1.35rem,2.2vw,1.8rem);font-weight:400;line-height:1.2}
 .catalog-group-heading span{flex-shrink:0;color:#788c7a;font-size:.75rem}
 @media(max-width:639px){.catalog-group-heading{margin-top:24px;padding-bottom:10px}.catalog-group-heading h3{font-size:1.25rem}.catalog-group-heading span{font-size:.68rem}}
+/* Descrições compactas no catálogo; detalhes completos na ficha. */
+.product-overview{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.ingredient-note{color:#687c6d;font-size:.78rem;line-height:1.5}
