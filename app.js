@@ -82,10 +82,25 @@
   function visualHTML(p, cls) {
     if (p && p.image) {
       return '<img class="' + (cls || "product-img") + '" src="' + esc(p.image) +
-        '" alt="' + esc(p.name + (p.illustrative ? ' — imagem ilustrativa gerada por IA' : '')) + '" loading="lazy">';
+        '" alt="' + esc(p.name + (p.illustrative ? ' — imagem ilustrativa gerada por IA' : '')) + '"' +
+        (p.fallbackImage ? ' data-fallback-image="' + esc(p.fallbackImage) + '"' : '') + ' loading="lazy">';
     }
     return bottleSVG(p ? p.color : null);
   }
+
+  // Se a imagem externa deixar de estar disponível, usar a ilustração local.
+  document.addEventListener("error", function (event) {
+    var img = event.target;
+    if (!img || img.tagName !== "IMG") return;
+    var fallback = img.getAttribute("data-fallback-image");
+    if (!fallback) return;
+    img.removeAttribute("data-fallback-image");
+    img.src = fallback;
+    img.alt += " — imagem ilustrativa gerada por IA";
+    var container = img.closest(".product-card, .modal-grid");
+    var note = container && container.querySelector(".illustration-note");
+    if (note) note.textContent = "Imagem ilustrativa gerada por IA; a embalagem real pode ser diferente.";
+  }, true);
 
   function badgeHTML(p) {
     if (!p.badge) return "";
@@ -225,7 +240,7 @@
         '<span class="tag tag-form">' + esc(p.form || "") + "</span></div>" +
         '<h3 class="product-name">' + esc(p.name) + "</h3>" +
         '<p class="product-spec">' + esc(p.spec || "") + "</p>" +
-        (p.illustrative ? '<p class="illustration-note">Imagem ilustrativa gerada por IA</p>' : '') +
+        (p.referenceImage ? '<p class="illustration-note">Imagem de referência; embalagem pode variar.</p>' : (p.illustrative ? '<p class="illustration-note">Imagem ilustrativa gerada por IA</p>' : '')) +
         '<p class="product-overview">' + esc(p.overview || "") + "</p>" +
         '<p class="product-price">' + esc(formatPrice(p.price)) + "</p>" +
         '<div class="product-actions">' +
@@ -379,7 +394,7 @@
           '<span class="tag tag-form">' + esc(p.form || "") + "</span></div>" +
           '<h2 id="modalTitle">' + esc(p.name) + "</h2>" +
           '<p class="spec-line">' + esc(p.spec || "") + "</p>" +
-          (p.illustrative ? '<p class="illustration-note">Imagem ilustrativa gerada por IA; a embalagem real pode ser diferente.</p>' : '') +
+          (p.referenceImage ? '<p class="illustration-note">Imagem de referência; a embalagem pode variar.</p>' : (p.illustrative ? '<p class="illustration-note">Imagem ilustrativa gerada por IA; a embalagem real pode ser diferente.</p>' : '')) +
           '<p class="product-price">' + esc(formatPrice(p.price)) + "</p>" +
           (p.sensitive ? '<p class="sensitive-note">⚠️ Produto para uma condição de saúde específica. Fale connosco no WhatsApp antes de comprar — não fazemos promessas de cura.</p>' : "") +
           "<h3>Sobre este produto</h3><p>" + esc(p.overview || "") + "</p>" +

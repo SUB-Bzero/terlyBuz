@@ -3,7 +3,7 @@
 window.PRODUCTS = [
   {
     "id": "vitamina-d3",
-    "image": "images/ilustracao-vitamina-d3.jpg",
+    "image": "images/en-vitamina-d3.jpg",
     "illustrative": true,
     "name": "Cápsula de Vitamina D3",
     "form": "Cápsulas",
@@ -21,7 +21,7 @@ window.PRODUCTS = [
   },
   {
     "id": "vitamina-e",
-    "image": "images/ilustracao-vitamina-e.jpg",
+    "image": "images/en-vitamina-e.jpg",
     "illustrative": true,
     "name": "Cápsula de Vitamina E",
     "form": "Cápsulas",
@@ -39,7 +39,7 @@ window.PRODUCTS = [
   },
   {
     "id": "wake-jqq",
-    "image": "images/ilustracao-wake-jqq.jpg",
+    "image": "images/en-wake-jqq.jpg",
     "illustrative": true,
     "name": "Wake JQQ Bebida Fresca",
     "form": "Bebida sólida",
@@ -57,7 +57,7 @@ window.PRODUCTS = [
   },
   {
     "id": "zinco",
-    "image": "images/ilustracao-zinco.jpg",
+    "image": "images/en-zinco.jpg",
     "illustrative": true,
     "name": "Comprimidos de Zinco (Adultos)",
     "form": "Comprimidos",
@@ -75,8 +75,9 @@ window.PRODUCTS = [
   },
   {
     "id": "vigpower",
-    "image": "images/ilustracao-vigpower.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-vig-power_22ad7e02-3dec-4bc6-b8eb-0bcc1899bc87.jpg?v=1797575037",
+    "fallbackImage": "images/en-vigpower.jpg",
+    "referenceImage": true,
     "name": "Cápsulas Vigpower",
     "form": "Cápsulas",
     "category": "homem",
@@ -93,8 +94,9 @@ window.PRODUCTS = [
   },
   {
     "id": "vitamina-c",
-    "image": "images/ilustracao-vitamina-c.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-vitamin-c_4eddb93d-3df0-4ee8-ab2c-b1f969ed732c.jpg?v=1797575038",
+    "fallbackImage": "images/en-vitamina-c.jpg",
+    "referenceImage": true,
     "name": "Comprimidos de Vitamina C",
     "form": "Comprimidos",
     "category": "vitaminas",
@@ -111,7 +113,7 @@ window.PRODUCTS = [
   },
   {
     "id": "pilulas-limpeza-utero",
-    "image": "images/ilustracao-pilulas-limpeza-utero.jpg",
+    "image": "images/en-pilulas-limpeza-utero.jpg",
     "illustrative": true,
     "name": "Pílulas de Limpeza de Útero",
     "form": "Pílulas",
@@ -129,8 +131,9 @@ window.PRODUCTS = [
   },
   {
     "id": "spirulina-plus",
-    "image": "images/ilustracao-spirulina-plus.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-spirulina-plus_b15e4fbf-3165-4918-8f72-ce77b3770b52.jpg?v=1797575041",
+    "fallbackImage": "images/en-spirulina-plus.jpg",
+    "referenceImage": true,
     "name": "Cápsulas Spirulina Plus",
     "form": "Cápsulas",
     "category": "imunidade",
@@ -147,7 +150,7 @@ window.PRODUCTS = [
   },
   {
     "id": "super-coq10",
-    "image": "images/ilustracao-super-coq10.jpg",
+    "image": "images/en-super-coq10.jpg",
     "illustrative": true,
     "name": "Cápsulas Super CoQ-10",
     "form": "Cápsulas",
@@ -165,8 +168,9 @@ window.PRODUCTS = [
   },
   {
     "id": "emagrecimento",
-    "image": "images/ilustracao-emagrecimento.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-slimming-capsule_5a4bd71d-f8e9-4c90-957a-3e5626780435.jpg?v=1797575038",
+    "fallbackImage": "images/en-emagrecimento.jpg",
+    "referenceImage": true,
     "name": "Cápsula de Emagrecimento",
     "form": "Cápsulas",
     "category": "peso",
@@ -183,8 +187,9 @@ window.PRODUCTS = [
   },
   {
     "id": "soy-power",
-    "image": "images/ilustracao-soy-power.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-soy-power_fc8374be-9a24-41d4-9489-04ef74a5ec6b.jpg?v=1797575039",
+    "fallbackImage": "images/en-soy-power.jpg",
+    "referenceImage": true,
     "name": "Soy Power — Cápsula de Poder da Soja",
     "form": "Cápsulas",
     "category": "mulher",
@@ -201,7 +206,7 @@ window.PRODUCTS = [
   },
   {
     "id": "prostata",
-    "image": "images/ilustracao-prostata.jpg",
+    "image": "images/en-prostata.jpg",
     "illustrative": true,
     "name": "Cápsulas dos Cuidados da Próstata",
     "form": "Cápsulas",
@@ -236,8 +241,9 @@ window.PRODUCTS = [
   },
   {
     "id": "geleia-real",
-    "image": "images/ilustracao-geleia-real.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-royal-jelly_7a515c63-9650-443b-b3ba-566b7c742c54.jpg?v=1797575039",
+    "fallbackImage": "images/en-geleia-real.jpg",
+    "referenceImage": true,
     "name": "Cápsulas de Geléia Real",
     "form": "Cápsulas",
     "category": "imunidade",
@@ -254,7 +260,7 @@ window.PRODUCTS = [
   },
   {
     "id": "selenio",
-    "image": "images/ilustracao-selenio.jpg",
+    "image": "images/en-selenio.jpg",
     "illustrative": true,
     "name": "Cápsulas Se (Adultos)",
     "form": "Comprimidos",
@@ -272,7 +278,7 @@ window.PRODUCTS = [
   },
   {
     "id": "polen-pinheiro",
-    "image": "images/ilustracao-polen-pinheiro.jpg",
+    "image": "images/en-polen-pinheiro.jpg",
     "illustrative": true,
     "name": "Comprimidos Mastigáveis de Pólen de Pinheiro",
     "form": "Comprimidos",
@@ -290,8 +296,9 @@ window.PRODUCTS = [
   },
   {
     "id": "propolis-plus",
-    "image": "images/ilustracao-propolis-plus.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-propolis-plus_2ddcf3e9-6a78-4afd-b367-42029bbc8c38.jpg?v=1797575039",
+    "fallbackImage": "images/en-propolis-plus.jpg",
+    "referenceImage": true,
     "name": "Cápsulas Própolis Plus",
     "form": "Cápsulas",
     "category": "imunidade",
@@ -308,7 +315,7 @@ window.PRODUCTS = [
   },
   {
     "id": "malapower",
-    "image": "images/ilustracao-malapower.jpg",
+    "image": "images/en-malapower.jpg",
     "illustrative": true,
     "name": "Cápsulas Malapower",
     "form": "Cápsulas",
@@ -327,7 +334,7 @@ window.PRODUCTS = [
   },
   {
     "id": "multivitaminicos",
-    "image": "images/ilustracao-multivitaminicos.jpg",
+    "image": "images/en-multivitaminicos.jpg",
     "illustrative": true,
     "name": "Comprimidos Multivitamínicos",
     "form": "Comprimidos",
@@ -345,7 +352,7 @@ window.PRODUCTS = [
   },
   {
     "id": "nmn-longevidade",
-    "image": "images/ilustracao-nmn-longevidade.jpg",
+    "image": "images/en-nmn-longevidade.jpg",
     "illustrative": true,
     "name": "Cápsulas de Longevidade NMN",
     "form": "Cápsulas",
@@ -363,7 +370,7 @@ window.PRODUCTS = [
   },
   {
     "id": "parasitas",
-    "image": "images/ilustracao-parasitas.jpg",
+    "image": "images/en-parasitas.jpg",
     "illustrative": true,
     "name": "Cápsulas para Parasitas",
     "form": "Cápsulas",
@@ -382,8 +389,9 @@ window.PRODUCTS = [
   },
   {
     "id": "rins-homem",
-    "image": "images/ilustracao-rins-homem.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-kidney-tonifying-men_417ea151-47ef-4ebb-bc24-cb5ab835419a.jpg?v=1797575039",
+    "fallbackImage": "images/en-rins-homem.jpg",
+    "referenceImage": true,
     "name": "Cápsulas de Tonificação de Rins (Homem)",
     "form": "Cápsulas",
     "category": "homem",
@@ -400,8 +408,9 @@ window.PRODUCTS = [
   },
   {
     "id": "rins-mulher",
-    "image": "images/ilustracao-rins-mulher.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-kidney-tonifying-women_63b8bdfd-a01d-4b64-aec8-c4a9ce4d08da.jpg?v=1797575039",
+    "fallbackImage": "images/en-rins-mulher.jpg",
+    "referenceImage": true,
     "name": "Cápsulas de Tonificação de Rins (Mulheres)",
     "form": "Cápsulas",
     "category": "mulher",
@@ -418,8 +427,9 @@ window.PRODUCTS = [
   },
   {
     "id": "lecitina",
-    "image": "images/ilustracao-lecitina.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-soybean-lecithin_74fd0bf5-3dbd-4b82-90d4-7f99b6ba85e1.jpg?v=1797575037",
+    "fallbackImage": "images/en-lecitina.jpg",
+    "referenceImage": true,
     "name": "Cápsulas Lecitina",
     "form": "Cápsulas",
     "category": "coracao",
@@ -436,7 +446,7 @@ window.PRODUCTS = [
   },
   {
     "id": "livergen",
-    "image": "images/ilustracao-livergen.jpg",
+    "image": "images/en-livergen.jpg",
     "illustrative": true,
     "name": "Cápsulas LiverGen",
     "form": "Cápsulas",
@@ -454,8 +464,9 @@ window.PRODUCTS = [
   },
   {
     "id": "glucoblock",
-    "image": "images/ilustracao-glucoblock.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-glucoblock_d66f4503-2889-4fc9-9cec-6c69a510f13d.jpg?v=1797575041",
+    "fallbackImage": "images/en-glucoblock.jpg",
+    "referenceImage": true,
     "name": "Cápsulas GlucoBlock",
     "form": "Cápsulas",
     "category": "peso",
@@ -472,7 +483,7 @@ window.PRODUCTS = [
   },
   {
     "id": "opc-uva",
-    "image": "images/ilustracao-opc-uva.jpg",
+    "image": "images/en-opc-uva.jpg",
     "illustrative": true,
     "name": "Extrato de Sementes de Uva e Cápsula (OPC)",
     "form": "Cápsulas",
@@ -490,8 +501,9 @@ window.PRODUCTS = [
   },
   {
     "id": "hepatsure",
-    "image": "images/ilustracao-hepatsure.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-hepatsure_0428b41a-f416-4580-959d-81c649ae5757.jpg?v=1797575040",
+    "fallbackImage": "images/en-hepatsure.jpg",
+    "referenceImage": true,
     "name": "Cápsulas HepatSure",
     "form": "Cápsulas",
     "category": "figado",
@@ -508,7 +520,7 @@ window.PRODUCTS = [
   },
   {
     "id": "jinpure",
-    "image": "images/ilustracao-jinpure.jpg",
+    "image": "images/en-jinpure.jpg",
     "illustrative": true,
     "name": "Cápsula JinPure",
     "form": "Cápsulas",
@@ -526,8 +538,9 @@ window.PRODUCTS = [
   },
   {
     "id": "ginkgo-biloba",
-    "image": "images/ilustracao-ginkgo-biloba.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-ginkgo-biloba_1e3ad7af-5441-4219-9b8f-b7a9579b6a88.jpg?v=1797575040",
+    "fallbackImage": "images/en-ginkgo-biloba.jpg",
+    "referenceImage": true,
     "name": "Cápsulas Ginkgo Biloba",
     "form": "Cápsulas",
     "category": "coracao",
@@ -561,7 +574,7 @@ window.PRODUCTS = [
   },
   {
     "id": "saude-gastrica",
-    "image": "images/ilustracao-saude-gastrica.jpg",
+    "image": "images/en-saude-gastrica.jpg",
     "illustrative": true,
     "name": "Comprimido de Saúde Gástrica",
     "form": "Comprimidos",
@@ -579,7 +592,7 @@ window.PRODUCTS = [
   },
   {
     "id": "cafe-ganoderma",
-    "image": "images/ilustracao-cafe-ganoderma.jpg",
+    "image": "images/en-cafe-ganoderma.jpg",
     "illustrative": true,
     "name": "Café Ganoderma",
     "form": "Bebida sólida",
@@ -597,8 +610,9 @@ window.PRODUCTS = [
   },
   {
     "id": "ganoderma-plus",
-    "image": "images/ilustracao-ganoderma-plus.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-ganoderma-plus_e9acf875-3ec8-46f0-8662-215fa67810c5.jpg?v=1797574802",
+    "fallbackImage": "images/en-ganoderma-plus.jpg",
+    "referenceImage": true,
     "name": "Cápsulas Ganoderma Plus",
     "form": "Cápsulas",
     "category": "imunidade",
@@ -632,7 +646,7 @@ window.PRODUCTS = [
   },
   {
     "id": "danshen-combo",
-    "image": "images/ilustracao-danshen-combo.jpg",
+    "image": "images/en-danshen-combo.jpg",
     "illustrative": true,
     "name": "Cápsulas Danshen Combo",
     "form": "Cápsulas",
@@ -650,7 +664,7 @@ window.PRODUCTS = [
   },
   {
     "id": "oleo-peixe",
-    "image": "images/ilustracao-oleo-peixe.jpg",
+    "image": "images/en-oleo-peixe.jpg",
     "illustrative": true,
     "name": "Cápsulas de Óleo de Peixe do Alto Mar",
     "form": "Cápsulas",
@@ -668,7 +682,7 @@ window.PRODUCTS = [
   },
   {
     "id": "detox-pad",
-    "image": "images/ilustracao-detox-pad.jpg",
+    "image": "images/en-detox-pad.jpg",
     "illustrative": true,
     "name": "Penso de Desintoxicação (Detox Pad)",
     "form": "Penso",
@@ -686,7 +700,7 @@ window.PRODUCTS = [
   },
   {
     "id": "bebida-energetica",
-    "image": "images/ilustracao-bebida-energetica.jpg",
+    "image": "images/en-bebida-energetica.jpg",
     "illustrative": true,
     "name": "Bebida Energética (Bebida Sólida)",
     "form": "Bebida sólida",
@@ -704,7 +718,7 @@ window.PRODUCTS = [
   },
   {
     "id": "clear-cjj",
-    "image": "images/ilustracao-clear-cjj.jpg",
+    "image": "images/en-clear-cjj.jpg",
     "illustrative": true,
     "name": "Clear CJJ Bebida Fresca",
     "form": "Bebida sólida",
@@ -722,7 +736,7 @@ window.PRODUCTS = [
   },
   {
     "id": "po-medula",
-    "image": "images/ilustracao-po-medula.jpg",
+    "image": "images/en-po-medula.jpg",
     "illustrative": true,
     "name": "Pó Composto de Medula",
     "form": "Pó",
@@ -740,8 +754,9 @@ window.PRODUCTS = [
   },
   {
     "id": "cordyceps-plus",
-    "image": "images/ilustracao-cordyceps-plus.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-cordyceps-plus_571250ba-4503-4f57-8451-dcbe95771bef.jpg?v=1797574802",
+    "fallbackImage": "images/en-cordyceps-plus.jpg",
+    "referenceImage": true,
     "name": "Cápsulas Cordyceps Plus",
     "form": "Cápsulas",
     "category": "imunidade",
@@ -758,7 +773,7 @@ window.PRODUCTS = [
   },
   {
     "id": "calcio-composto",
-    "image": "images/ilustracao-calcio-composto.jpg",
+    "image": "images/en-calcio-composto.jpg",
     "illustrative": true,
     "name": "Pó de Nutriente de Cálcio Composto",
     "form": "Pó",
@@ -776,7 +791,7 @@ window.PRODUCTS = [
   },
   {
     "id": "calcio-acucar",
-    "image": "images/ilustracao-calcio-acucar.jpg",
+    "image": "images/en-calcio-acucar.jpg",
     "illustrative": true,
     "name": "Cálcio Composto com Suporte de Açúcar no Sangue",
     "form": "Pó",
@@ -794,7 +809,7 @@ window.PRODUCTS = [
   },
   {
     "id": "calcio-criancas",
-    "image": "images/ilustracao-calcio-criancas.jpg",
+    "image": "images/en-calcio-criancas.jpg",
     "illustrative": true,
     "name": "Cálcio Composto para Crianças",
     "form": "Pó",
@@ -812,7 +827,7 @@ window.PRODUCTS = [
   },
   {
     "id": "calcio-capsulas",
-    "image": "images/ilustracao-calcio-capsulas.jpg",
+    "image": "images/en-calcio-capsulas.jpg",
     "illustrative": true,
     "name": "Cálcio em Cápsulas",
     "form": "Cápsulas",
@@ -830,8 +845,9 @@ window.PRODUCTS = [
   },
   {
     "id": "quitosana",
-    "image": "images/ilustracao-quitosana.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-chitosan_12cb4618-b9fa-4a94-b927-036a25bfc941.jpg?v=1797575038",
+    "fallbackImage": "images/en-quitosana.jpg",
+    "referenceImage": true,
     "name": "Cápsula Quitosana",
     "form": "Cápsulas",
     "category": "peso",
@@ -848,7 +864,7 @@ window.PRODUCTS = [
   },
   {
     "id": "a-power",
-    "image": "images/ilustracao-a-power.jpg",
+    "image": "images/en-a-power.jpg",
     "illustrative": true,
     "name": "Cápsulas A-Power",
     "form": "Cápsulas",
@@ -866,8 +882,9 @@ window.PRODUCTS = [
   },
   {
     "id": "arthropower",
-    "image": "images/ilustracao-arthropower.jpg",
-    "illustrative": true,
+    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-arthropower_81952d46-afc5-4cf4-bc75-c46083ce1cdf.jpg?v=1797575038",
+    "fallbackImage": "images/en-arthropower.jpg",
+    "referenceImage": true,
     "name": "Cápsulas Arthropower",
     "form": "Cápsulas",
     "category": "outros",
@@ -884,7 +901,7 @@ window.PRODUCTS = [
   },
   {
     "id": "adesivo-ossos",
-    "image": "images/ilustracao-adesivo-ossos.jpg",
+    "image": "images/en-adesivo-ossos.jpg",
     "illustrative": true,
     "name": "Adesivo para Cuidados dos Ossos",
     "form": "Adesivo",
@@ -902,7 +919,7 @@ window.PRODUCTS = [
   },
   {
     "id": "beta-caroteno-licopeno",
-    "image": "images/ilustracao-beta-caroteno-licopeno.jpg",
+    "image": "images/en-beta-caroteno-licopeno.jpg",
     "illustrative": true,
     "name": "Cápsulas B-Caroteno & Licopeno",
     "form": "Cápsulas",
@@ -937,7 +954,7 @@ window.PRODUCTS = [
   },
   {
     "id": "ansiedade-estresse",
-    "image": "images/ilustracao-ansiedade-estresse.jpg",
+    "image": "images/en-ansiedade-estresse.jpg",
     "illustrative": true,
     "name": "Cápsula para Alívio de Ansiedade e Estresse",
     "form": "Cápsulas",
