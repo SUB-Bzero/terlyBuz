@@ -389,8 +389,7 @@ window.PRODUCTS = [
   },
   {
     "id": "rins-homem",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-kidney-tonifying-men_417ea151-47ef-4ebb-bc24-cb5ab835419a.jpg?v=1797575039",
-    "fallbackImage": "images/en-rins-homem.jpg",
+    "image": "images/rins-homem-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas de Tonificação de Rins (Homem)",
     "form": "Cápsulas",
@@ -408,8 +407,7 @@ window.PRODUCTS = [
   },
   {
     "id": "rins-mulher",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-kidney-tonifying-women_63b8bdfd-a01d-4b64-aec8-c4a9ce4d08da.jpg?v=1797575039",
-    "fallbackImage": "images/en-rins-mulher.jpg",
+    "image": "images/rins-mulher-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas de Tonificação de Rins (Mulheres)",
     "form": "Cápsulas",
@@ -520,8 +518,8 @@ window.PRODUCTS = [
   },
   {
     "id": "jinpure",
-    "image": "images/en-jinpure.jpg",
-    "illustrative": true,
+    "image": "images/jinpure-original.jpg",
+    "referenceImage": true,
     "name": "Cápsula JinPure",
     "form": "Cápsulas",
     "category": "respiratorio",
@@ -538,8 +536,7 @@ window.PRODUCTS = [
   },
   {
     "id": "ginkgo-biloba",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-ginkgo-biloba_1e3ad7af-5441-4219-9b8f-b7a9579b6a88.jpg?v=1797575040",
-    "fallbackImage": "images/en-ginkgo-biloba.jpg",
+    "image": "images/ginkgo-biloba-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas Ginkgo Biloba",
     "form": "Cápsulas",
@@ -628,7 +625,8 @@ window.PRODUCTS = [
   },
   {
     "id": "oleo-alho",
-    "image": "images/oleo-alho.jpg",
+    "image": "images/oleo-alho-original.jpg",
+    "referenceImage": true,
     "name": "Cápsulas de Óleo de Alho",
     "form": "Cápsulas",
     "category": "coracao",
