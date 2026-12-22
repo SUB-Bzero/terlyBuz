@@ -638,8 +638,8 @@ window.PRODUCTS = [
   },
   {
     "id": "danshen-combo",
-    "image": "images/en-danshen-combo.jpg",
-    "illustrative": true,
+    "image": "images/danshen-combo-original.jpg",
+    "referenceImage": true,
     "name": "Cápsulas Danshen Combo",
     "form": "Cápsulas",
     "category": "coracao",
@@ -818,8 +818,8 @@ window.PRODUCTS = [
   },
   {
     "id": "calcio-capsulas",
-    "image": "images/en-calcio-capsulas.jpg",
-    "illustrative": true,
+    "image": "images/calcio-capsulas-original.jpg",
+    "referenceImage": true,
     "name": "Cálcio em Cápsulas",
     "form": "Cápsulas",
     "category": "vitaminas",
