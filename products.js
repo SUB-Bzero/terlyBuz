@@ -71,7 +71,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#5b4a8a",
-    "price": null
+    "price": 14400
   },
   {
     "id": "vigpower",
@@ -89,7 +89,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#1d2b4f",
-    "price": null
+    "price": 23500
   },
   {
     "id": "vitamina-c",
@@ -107,7 +107,7 @@ window.PRODUCTS = [
     ],
     "badge": "bestseller",
     "color": "#c0392b",
-    "price": null
+    "price": 10900
   },
   {
     "id": "pilulas-limpeza-utero",
@@ -125,7 +125,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#a8325a",
-    "price": null
+    "price": 28800
   },
   {
     "id": "spirulina-plus",
@@ -143,7 +143,7 @@ window.PRODUCTS = [
     ],
     "badge": "bestseller",
     "color": "#1e6b3a",
-    "price": null
+    "price": 18900
   },
   {
     "id": "super-coq10",
@@ -197,7 +197,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#c46a8a",
-    "price": null
+    "price": 16500
   },
   {
     "id": "prostata",
@@ -232,7 +232,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#7a6a3f",
-    "price": null
+    "price": 31500
   },
   {
     "id": "geleia-real",
@@ -250,7 +250,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#b8542f",
-    "price": null
+    "price": 16800
   },
   {
     "id": "selenio",
@@ -304,7 +304,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#8a5a2b",
-    "price": null
+    "price": 24300
   },
   {
     "id": "malapower",
@@ -323,7 +323,7 @@ window.PRODUCTS = [
     "badge": null,
     "sensitive": true,
     "color": "#2b3a67",
-    "price": null
+    "price": 13500
   },
   {
     "id": "multivitaminicos",
@@ -432,7 +432,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#3d7a2e",
-    "price": null
+    "price": 18000
   },
   {
     "id": "livergen",
@@ -504,7 +504,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#a83232",
-    "price": null
+    "price": 23500
   },
   {
     "id": "jinpure",
@@ -522,7 +522,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#1e6b3a",
-    "price": null
+    "price": 19800
   },
   {
     "id": "ginkgo-biloba",
@@ -540,7 +540,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#3d7a2e",
-    "price": null
+    "price": 20900
   },
   {
     "id": "ginseng-rhs",
@@ -557,7 +557,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#b8542f",
-    "price": null
+    "price": 34400
   },
   {
     "id": "saude-gastrica",
@@ -593,7 +593,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#6b4a2f",
-    "price": null
+    "price": 16500
   },
   {
     "id": "ganoderma-plus",
@@ -611,7 +611,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#7a2e2e",
-    "price": null
+    "price": 20700
   },
   {
     "id": "oleo-alho",
@@ -628,7 +628,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#4a5d23",
-    "price": null
+    "price": 20280
   },
   {
     "id": "danshen-combo",
@@ -754,7 +754,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#1e6b3a",
-    "price": null
+    "price": 18000
   },
   {
     "id": "calcio-composto",
@@ -844,7 +844,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#1e6b3a",
-    "price": null
+    "price": 21600
   },
   {
     "id": "a-power",
@@ -862,7 +862,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#1e6b3a",
-    "price": null
+    "price": 23500
   },
   {
     "id": "arthropower",
@@ -898,7 +898,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#1e6b3a",
-    "price": null
+    "price": 13500
   },
   {
     "id": "beta-caroteno-licopeno",
@@ -933,7 +933,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#1e6b3a",
-    "price": null
+    "price": 18900
   },
   {
     "id": "ansiedade-estresse",
