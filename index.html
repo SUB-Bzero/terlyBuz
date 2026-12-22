@@ -24,8 +24,8 @@
 <meta name="twitter:image" content="https://terlybuz.vercel.app/images/social-cover.jpg">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="styles.css" as="style">
-<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="styles.css?v=202612-detalhes" as="style">
+<link rel="stylesheet" href="styles.css?v=202612-detalhes">
 
 <!-- ============================================================
      TRACKING (opcional — preencha os IDs em app.js > CONFIG)
@@ -166,9 +166,9 @@
         <div class="toolbar-right">
           <label class="sr-only" for="sortSelect">Ordenar produtos</label>
           <select id="sortSelect">
-            <option value="relevancia">Ordenar: Relevância</option>
-            <option value="az">Nome (A–Z)</option>
-            <option value="categoria">Categoria</option>
+            <option value="relevancia">Categorias em destaque</option>
+            <option value="az">Nome (A–Z, todos)</option>
+            <option value="categoria">Categorias (A–Z)</option>
           </select>
           <button class="btn btn-ghost" id="favToggle" aria-pressed="false">♥ Favoritos</button>
         </div>
@@ -319,7 +319,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-<script src="products.js?v=202612-novos-produtos" defer></script>
-<script src="app.js?v=202612-labels" defer></script>
+<script src="products.js?v=202612-detalhes" defer></script>
+<script src="app.js?v=202612-detalhes" defer></script>
 </body>
 </html>

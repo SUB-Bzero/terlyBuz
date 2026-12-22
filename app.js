@@ -261,7 +261,29 @@
     var grid = $("#productGrid");
     if (!grid) return;
     var list = filtered();
-    grid.innerHTML = list.map(cardHTML).join("");
+    if (state.sort === "az") {
+      // Uma lista contínua mantém a ordenação A–Z global.
+      grid.innerHTML = list.map(cardHTML).join("");
+    } else {
+      var categories = (window.CATEGORIES || []).filter(function (c) {
+        return c.id !== "todos" && list.some(function (p) { return p.category === c.id; });
+      });
+      // Preserva produtos cuja categoria ainda não esteja na lista de categorias.
+      list.forEach(function (p) {
+        if (!categories.some(function (c) { return c.id === p.category; })) {
+          categories.push({ id: p.category, label: catLabel(p.category) });
+        }
+      });
+      if (state.sort === "categoria") {
+        categories.sort(function (a, b) { return a.label.localeCompare(b.label, "pt"); });
+      }
+      grid.innerHTML = categories.map(function (c) {
+        var items = list.filter(function (p) { return p.category === c.id; });
+        return '<div class="catalog-group-heading"><h3>' + esc(c.label) + '</h3><span>' +
+          items.length + (items.length === 1 ? ' produto' : ' produtos') + '</span></div>' +
+          items.map(cardHTML).join("");
+      }).join("");
+    }
     var empty = $("#emptyState");
     if (empty) empty.hidden = list.length > 0;
     var rc = $("#resultCount");
@@ -399,6 +421,7 @@
           (p.sensitive ? '<p class="sensitive-note">⚠️ Produto para uma condição de saúde específica. Fale connosco no WhatsApp antes de comprar — não fazemos promessas de cura.</p>' : "") +
           "<h3>Sobre este produto</h3><p>" + esc(p.overview || "") + "</p>" +
           "<h3>Ingredientes</h3><p class=\"ingredients\">" + esc(p.ingredients || "—") + "</p>" +
+          '<p class="ingredient-note">Informações do catálogo; confirme a composição no rótulo, especialmente em caso de alergias.</p>' +
           ((p.benefits && p.benefits.length) ? "<h3>Benefícios</h3><ul>" + p.benefits.map(function (b) { return "<li>" + esc(b) + "</li>"; }).join("") + "</ul>" : "") +
           ((p.usage && p.usage.length) ? "<h3>Como usar</h3><ul>" + p.usage.map(function (u) { return "<li>" + esc(u) + "</li>"; }).join("") + "</ul>" : "") +
           '<div class="modal-actions">' +

@@ -10,7 +10,7 @@ window.PRODUCTS = [
     "category": "vitaminas",
     "spec": "0,5 g × 60 cápsulas",
     "ingredients": "Vitamina D3",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsula de Vitamina D3 da Green World. Apresentação indicada: 0,5 g × 60 cápsulas. A composição indicada no catálogo inclui Vitamina D3.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -28,7 +28,7 @@ window.PRODUCTS = [
     "category": "vitaminas",
     "spec": "500 mg × 100 cápsulas",
     "ingredients": "Vitamina E",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsula de Vitamina E da Green World. Apresentação indicada: 500 mg × 100 cápsulas. A composição indicada no catálogo inclui Vitamina E.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -46,7 +46,7 @@ window.PRODUCTS = [
     "category": "figado",
     "spec": "3 g × 6 saquetas (ou 3 g × 4 saquetas)",
     "ingredients": "Pó de uva, pó de oligopeptídeo de milho, radix et rizoma glycyrrhizae, sêmen hoveniae, radix puerariae lobatae, rizoma curcumae longae, fructus mori, fructus lycii, oligossacarídeo de quitosana, polissacarídeo de hyriopsis cumingii",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Wake JQQ Bebida Fresca da Green World. Apresentação indicada: 3 g × 6 saquetas (ou 3 g × 4 saquetas). A composição indicada no catálogo inclui Pó de uva, pó de oligopeptídeo de milho, radix et rizoma glycyrrhizae.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -64,7 +64,7 @@ window.PRODUCTS = [
     "category": "vitaminas",
     "spec": "1000 mg × 60 comprimidos",
     "ingredients": "Lactato de zinco",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Comprimidos de Zinco (Adultos) da Green World. Apresentação indicada: 1000 mg × 60 comprimidos. A composição indicada no catálogo inclui Lactato de zinco.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -82,7 +82,7 @@ window.PRODUCTS = [
     "category": "homem",
     "spec": "300 mg × 6 cápsulas",
     "ingredients": "Cuscuta de semen, frutos lycii, pó de rizoma dioscoreae, radix rehmanniae praeparata, córtex moutan, radix astragália em pó, folium mori",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas Vigpower da Green World. Apresentação indicada: 300 mg × 6 cápsulas. A composição indicada no catálogo inclui Cuscuta de semen, frutos lycii, pó de rizoma dioscoreae.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -100,7 +100,7 @@ window.PRODUCTS = [
     "category": "vitaminas",
     "spec": "700 mg × 60 comprimidos",
     "ingredients": "Vitamina C",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Comprimidos de Vitamina C da Green World. Apresentação indicada: 700 mg × 60 comprimidos. A composição indicada no catálogo inclui Vitamina C.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -118,7 +118,7 @@ window.PRODUCTS = [
     "category": "mulher",
     "spec": "1 g × 6 pílulas / caixa",
     "ingredients": "Fruto de Cnidii, Rizoma Smilacis Chines, Rizoma Chuanxiong, Erva Leonuri, Raiz de Stemona Radix, Radix Angelicae Sinensis, Erva Menthae, Nanopartículas de Platina",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Pílulas de Limpeza de Útero da Green World. Apresentação indicada: 1 g × 6 pílulas / caixa. A composição indicada no catálogo inclui Fruto de Cnidii, Rizoma Smilacis Chines, Rizoma Chuanxiong.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -136,7 +136,7 @@ window.PRODUCTS = [
     "category": "imunidade",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Spirulina em pó, extrato de radix et rizoma ginseng rubra, carbonato de cálcio moído",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas Spirulina Plus da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Spirulina em pó, extrato de radix et rizoma ginseng rubra, carbonato de cálcio moído.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -154,7 +154,7 @@ window.PRODUCTS = [
     "category": "coracao",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Extrato de radix et rizoma salviae miltiorrhizae, radix astragália extra, coenzima Q10, pólen pini",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas Super CoQ-10 da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Extrato de radix et rizoma salviae miltiorrhizae, radix astragália extra, coenzima Q10.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -173,7 +173,7 @@ window.PRODUCTS = [
     "category": "peso",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Extrato de Café Verde, Extrato de Feijão Branco, Extrato de Agaricus Bisporus, Extrato de Sêmen Cassie, Extrato de Folium Nelumbinis, Extrato de Amoreira, Extrato de Fructus Crataegi, Extrato de Citrus Aurantium, Radix Puerariae Lobatae em Pó",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsula de Emagrecimento da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Extrato de Café Verde, Extrato de Feijão Branco, Extrato de Agaricus Bisporus.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -192,7 +192,7 @@ window.PRODUCTS = [
     "category": "mulher",
     "spec": "300 mg × 90 cápsulas",
     "ingredients": "Isoflavona de Soja, Pó de Feijão Preto, Esporo de Ganoderma Lucidum quebrado com Sporoderm, Extrato de Radix Angelica Dahuricae",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Soy Power — Cápsula de Poder da Soja da Green World. Apresentação indicada: 300 mg × 90 cápsulas. A composição indicada no catálogo inclui Isoflavona de Soja, Pó de Feijão Preto, Esporo de Ganoderma Lucidum quebrado com Sporoderm.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -210,7 +210,7 @@ window.PRODUCTS = [
     "category": "homem",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Extrato de herba plantaginis, extrato de radix hermanniae, extrato de rizoma anemarrhenae, extrato de radix paeoniae rubra, extrato de cortex phellodendri chinensis, extrato de frutos ligustri lucidi, extrato de herba ecliptae",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas dos Cuidados da Próstata da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Extrato de herba plantaginis, extrato de radix hermanniae, extrato de rizoma anemarrhenae.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -227,7 +227,7 @@ window.PRODUCTS = [
     "category": "peso",
     "spec": "500 g / garrafa",
     "ingredients": "Isolado de proteína de soja, pó de proteína de amendoim, lecitina de soja",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Proteína em Pó da Green World. Apresentação indicada: 500 g / garrafa. A composição indicada no catálogo inclui Isolado de proteína de soja, pó de proteína de amendoim, lecitina de soja.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -245,7 +245,7 @@ window.PRODUCTS = [
     "category": "imunidade",
     "spec": "600 mg × 30 cápsulas",
     "ingredients": "Pó liofilizado de geleia real, cera flava",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas de Geléia Real da Green World. Apresentação indicada: 600 mg × 30 cápsulas. A composição indicada no catálogo inclui Pó liofilizado de geleia real, cera flava.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -263,7 +263,7 @@ window.PRODUCTS = [
     "category": "vitaminas",
     "spec": "700 mg × 30 comprimidos",
     "ingredients": "Selénio orgânico",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas Se (Adultos) da Green World. Apresentação indicada: 700 mg × 30 comprimidos. A composição indicada no catálogo inclui Selénio orgânico.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -281,7 +281,7 @@ window.PRODUCTS = [
     "category": "imunidade",
     "spec": "0,5 g × 90 comprimidos",
     "ingredients": "Pólen de Pinheiro",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Comprimidos Mastigáveis de Pólen de Pinheiro da Green World. Apresentação indicada: 0,5 g × 90 comprimidos. A composição indicada no catálogo inclui Pólen de Pinheiro.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -300,7 +300,7 @@ window.PRODUCTS = [
     "category": "imunidade",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Própolis",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas Própolis Plus da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Própolis.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -318,7 +318,7 @@ window.PRODUCTS = [
     "category": "outros",
     "spec": "500 mg × 16 cápsulas",
     "ingredients": "Extrato de lophatherum gracile, extrato de radix astragali, radix et rizoma glycyrrhizae",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas Malapower da Green World. Apresentação indicada: 500 mg × 16 cápsulas. A composição indicada no catálogo inclui Extrato de lophatherum gracile, extrato de radix astragali, radix et rizoma glycyrrhizae.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -337,7 +337,7 @@ window.PRODUCTS = [
     "category": "vitaminas",
     "spec": "1000 mg × 100 comprimidos",
     "ingredients": "Vitaminas A, B1, B2, B6, B12, C, D, E, ácido fólico, niacina, carbonato de cálcio moído, estearato de magnésio",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Comprimidos Multivitamínicos da Green World. Apresentação indicada: 1000 mg × 100 comprimidos. A composição indicada no catálogo inclui Vitaminas A, B1, B2.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -355,7 +355,7 @@ window.PRODUCTS = [
     "category": "imunidade",
     "spec": "500 mg × 30 cápsulas × 2 garrafas",
     "ingredients": "Extrato de Abacate, Extrato de Brócolis, Extrato de Pepino, Extrato de Mirtilo, Extrato de Levedura",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas de Longevidade NMN da Green World. Apresentação indicada: 500 mg × 30 cápsulas × 2 garrafas. A composição indicada no catálogo inclui Extrato de Abacate, Extrato de Brócolis, Extrato de Pepino.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -373,7 +373,7 @@ window.PRODUCTS = [
     "category": "outros",
     "spec": "500 mg × 30 cápsulas",
     "ingredients": "Radix Astragali Extrato, Extrato de Gracile Lophatherum",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas para Parasitas da Green World. Apresentação indicada: 500 mg × 30 cápsulas. A composição indicada no catálogo inclui Radix Astragali Extrato, Extrato de Gracile Lophatherum.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -392,7 +392,7 @@ window.PRODUCTS = [
     "category": "homem",
     "spec": "500 mg × 100 cápsulas",
     "ingredients": "Rizoma Dioscórea, frutos lycii, radix et rizoma ginseng, córtex cinnamomi, sêmen euryales, concha ostreae, flos chrysanthemi",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas de Tonificação de Rins (Homem) da Green World. Apresentação indicada: 500 mg × 100 cápsulas. A composição indicada no catálogo inclui Rizoma Dioscórea, frutos lycii, radix et rizoma ginseng.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -410,7 +410,7 @@ window.PRODUCTS = [
     "category": "mulher",
     "spec": "500 mg × 100 cápsulas",
     "ingredients": "Extrato de Frutos Ligustro Lucid, Extrato de Radix Angelicae Sinensis, Extrato de Bulbus Lilii, Extrato de Sêmen Persicae, Extrato de Frutos Mori, Extrato de Radix Codonopsis",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas de Tonificação de Rins (Mulheres) da Green World. Apresentação indicada: 500 mg × 100 cápsulas. A composição indicada no catálogo inclui Extrato de Frutos Ligustro Lucid, Extrato de Radix Angelicae Sinensis, Extrato de Bulbus Lilii.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -428,7 +428,7 @@ window.PRODUCTS = [
     "category": "coracao",
     "spec": "1200 mg × 100 cápsulas",
     "ingredients": "Lecitina",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas Lecitina da Green World. Apresentação indicada: 1200 mg × 100 cápsulas. A composição indicada no catálogo inclui Lecitina.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -446,7 +446,7 @@ window.PRODUCTS = [
     "category": "figado",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Extrato de flos crisântemo, extrato de herba taraxaci, extrato de frutos lycii, rizoma dioscórea, radix angelicae, extrato de dahuricae, extrato de cassiae de sêmen",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas LiverGen da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Extrato de flos crisântemo, extrato de herba taraxaci, extrato de frutos lycii.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -465,7 +465,7 @@ window.PRODUCTS = [
     "category": "peso",
     "spec": "500 mg × 30 cápsulas",
     "ingredients": "Pó de bálsamo de pêra, extrato de folium mori, extrato de radix astragali, extrato de folium ginkgo",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas GlucoBlock da Green World. Apresentação indicada: 500 mg × 30 cápsulas. A composição indicada no catálogo inclui Pó de bálsamo de pêra, extrato de folium mori, extrato de radix astragali.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -483,7 +483,7 @@ window.PRODUCTS = [
     "category": "imunidade",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Extrato de uva, vitamina E, cenoura em pó",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Extrato de Sementes de Uva e Cápsula (OPC) da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Extrato de uva, vitamina E, cenoura em pó.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -502,7 +502,7 @@ window.PRODUCTS = [
     "category": "figado",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Sibilina, schisandra chinensis, extrato de radix et rizoma Salviae miltiorrhizae, extrato de radix et rizoma glycyrrhizae, extrato de radix bupleuri",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas HepatSure da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Sibilina, schisandra chinensis, extrato de radix et rizoma Salviae miltiorrhizae.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -520,7 +520,7 @@ window.PRODUCTS = [
     "category": "respiratorio",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Extrato de Frutas Forsythiae, Extrato de Flor Lonicera, Extrato de Folha de Perilla, Extrato de Semente Amarga Armênia, Extrato de Semente de Ginkgo, Extrato de Fritillaria, Extrato de Erva Taraxaci, Extrato de Erva Houttuynia, Extrato de Erva Mosle, Raiz e Extrato de Rhizoma Rhodiolae Rhodicola, Ervas de Hortelã, Óleo de Ervas Moslae",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsula JinPure da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Extrato de Frutas Forsythiae, Extrato de Flor Lonicera, Extrato de Folha de Perilla.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -538,7 +538,7 @@ window.PRODUCTS = [
     "category": "coracao",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Extrato de Ginkgo Biloba, pó de radiz astragali",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas Ginkgo Biloba da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Extrato de Ginkgo Biloba, pó de radiz astragali.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -555,7 +555,7 @@ window.PRODUCTS = [
     "category": "energia",
     "spec": "350 mg × 30 cápsulas",
     "ingredients": "Radix et rhizoma ginseng rubra",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas Ginseng RHS da Green World. Apresentação indicada: 350 mg × 30 cápsulas. A composição indicada no catálogo inclui Radix et rhizoma ginseng rubra.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -573,7 +573,7 @@ window.PRODUCTS = [
     "category": "digestao",
     "spec": "800 mg × 30 comprimidos",
     "ingredients": "Rizoma dioscoreae, extrato de frutos crataegi, extratos de frutos hordei germinantes, extrato de pericárpio citri reticular",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Comprimido de Saúde Gástrica da Green World. Apresentação indicada: 800 mg × 30 comprimidos. A composição indicada no catálogo inclui Rizoma dioscoreae, extrato de frutos crataegi, extratos de frutos hordei germinantes.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -591,7 +591,7 @@ window.PRODUCTS = [
     "category": "energia",
     "spec": "15 g × 12 saquetas",
     "ingredients": "Pó de café instantâneo, Ganoderma",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Café Ganoderma da Green World. Apresentação indicada: 15 g × 12 saquetas. A composição indicada no catálogo inclui Pó de café instantâneo, Ganoderma.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -609,7 +609,7 @@ window.PRODUCTS = [
     "category": "imunidade",
     "spec": "300 mg × 60 cápsulas",
     "ingredients": "Ganoderma quebrado por esporodem, lucid em spore, pó de micélio (cordyceps sinensis), extrato de radiz et rizoma ginseng rubra",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas Ganoderma Plus da Green World. Apresentação indicada: 300 mg × 60 cápsulas. A composição indicada no catálogo inclui Ganoderma quebrado por esporodem, lucid em spore, pó de micélio (cordyceps sinensis).",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -627,7 +627,7 @@ window.PRODUCTS = [
     "category": "coracao",
     "spec": "350 mg × 60 cápsulas",
     "ingredients": "Óleo de Alho",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas de Óleo de Alho da Green World. Apresentação indicada: 350 mg × 60 cápsulas. A composição indicada no catálogo inclui Óleo de Alho.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -645,7 +645,7 @@ window.PRODUCTS = [
     "category": "coracao",
     "spec": "300 mg × 30 cápsulas",
     "ingredients": "Extrato de radix et rizoma notoginseng, extrato de radiz rhizoma sálvia miltiorrhizae, extrato de rizoma chuanxiong, extrato de fios charthami",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas Danshen Combo da Green World. Apresentação indicada: 300 mg × 30 cápsulas. A composição indicada no catálogo inclui Extrato de radix et rizoma notoginseng, extrato de radiz rhizoma sálvia miltiorrhizae, extrato de rizoma chuanxiong.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -663,7 +663,7 @@ window.PRODUCTS = [
     "category": "coracao",
     "spec": "100 mg × 100 cápsulas",
     "ingredients": "Cápsula de Óleo de peixe de alto-mar",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas de Óleo de Peixe do Alto Mar da Green World. Apresentação indicada: 100 mg × 100 cápsulas. A composição indicada no catálogo inclui Cápsula de Óleo de peixe de alto-mar.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -681,7 +681,7 @@ window.PRODUCTS = [
     "category": "figado",
     "spec": "10 peças / pacote",
     "ingredients": "Vitamina C, extratos botânicos, quitosana, bambu natural, extratos de vinagre",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Penso de Desintoxicação (Detox Pad) da Green World. Apresentação indicada: 10 peças / pacote. A composição indicada no catálogo inclui Vitamina C, extratos botânicos, quitosana.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -699,7 +699,7 @@ window.PRODUCTS = [
     "category": "energia",
     "spec": "3,5 g × 6 saquetas",
     "ingredients": "Pó de sumo de uva, dextrina resistente, taurina, aminoácido em pó de bicho-da-seda crisálida, proteína de soro de leite em pó, açaí em pó, radiz et rizomas ginseng (cultivo artificial), nicotinamida, vitamina B, ácido patogénico, vitamina B6, vitamina C, lactato de cálcio, fosfato de cálcio, gluconato de magnésio, sulfato de ferro, zinco lactato",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Bebida Energética (Bebida Sólida) da Green World. Apresentação indicada: 3,5 g × 6 saquetas. A composição indicada no catálogo inclui Pó de sumo de uva, dextrina resistente, taurina.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -717,7 +717,7 @@ window.PRODUCTS = [
     "category": "digestao",
     "spec": "3,5 g × 6 ou 4 saquetas",
     "ingredients": "Pó de broto de cevada, peptídeo de albumina, ervas taraxaci e cirsii, alcaçuz e frutos",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Clear CJJ Bebida Fresca da Green World. Apresentação indicada: 3,5 g × 6 ou 4 saquetas. A composição indicada no catálogo inclui Pó de broto de cevada, peptídeo de albumina, ervas taraxaci e cirsii.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -735,7 +735,7 @@ window.PRODUCTS = [
     "category": "vitaminas",
     "spec": "15 g por saqueta",
     "ingredients": "Proteína de amendoim, milho, arroz, proteína de soja, cálcio, lecitina de soja, pó de medula e ginseng",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Pó Composto de Medula da Green World. Apresentação indicada: 15 g por saqueta. A composição indicada no catálogo inclui Proteína de amendoim, milho, arroz.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -753,7 +753,7 @@ window.PRODUCTS = [
     "category": "imunidade",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Cordyceps sinensis mycelium e extrato de ginseng vermelho",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas Cordyceps Plus da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Cordyceps sinensis mycelium e extrato de ginseng vermelho.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -771,7 +771,7 @@ window.PRODUCTS = [
     "category": "vitaminas",
     "spec": "10 g × 10 saquetas",
     "ingredients": "Leite em pó desnatado, cálcio, peptídeos de colagénio de peixe, hialuronato de sódio e vitaminas",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Pó de Nutriente de Cálcio Composto da Green World. Apresentação indicada: 10 g × 10 saquetas. A composição indicada no catálogo inclui Leite em pó desnatado, cálcio, peptídeos de colagénio de peixe.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -789,7 +789,7 @@ window.PRODUCTS = [
     "category": "vitaminas",
     "spec": "10 g × 10 saquetas",
     "ingredients": "Leite em pó desnatado, cálcio, colagénio de peixe, hialuronato de sódio, vitaminas e abóbora em pó",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cálcio Composto com Suporte de Açúcar no Sangue da Green World. Apresentação indicada: 10 g × 10 saquetas. A composição indicada no catálogo inclui Leite em pó desnatado, cálcio, colagénio de peixe.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -807,7 +807,7 @@ window.PRODUCTS = [
     "category": "vitaminas",
     "spec": "10 g × 10 saquetas",
     "ingredients": "Leite em pó, cálcio, arroz, gema em pó, colagénio de peixe, vitaminas e minerais",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cálcio Composto para Crianças da Green World. Apresentação indicada: 10 g × 10 saquetas. A composição indicada no catálogo inclui Leite em pó, cálcio, arroz.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -825,7 +825,7 @@ window.PRODUCTS = [
     "category": "vitaminas",
     "spec": "1000 mg × 100 cápsulas",
     "ingredients": "Carbonato de cálcio, vitamina D e óleo de soja",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cálcio em Cápsulas da Green World. Apresentação indicada: 1000 mg × 100 cápsulas. A composição indicada no catálogo inclui Carbonato de cálcio, vitamina D e óleo de soja.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -844,7 +844,7 @@ window.PRODUCTS = [
     "category": "peso",
     "spec": "400 mg × 60 cápsulas",
     "ingredients": "Quitosana",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsula Quitosana da Green World. Apresentação indicada: 400 mg × 60 cápsulas. A composição indicada no catálogo inclui Quitosana.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -862,7 +862,7 @@ window.PRODUCTS = [
     "category": "imunidade",
     "spec": "360 mg × 60 cápsulas",
     "ingredients": "Esporos de Ganoderma lucidum, astrágalo, madressilva japonesa e ginseng vermelho",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas A-Power da Green World. Apresentação indicada: 360 mg × 60 cápsulas. A composição indicada no catálogo inclui Esporos de Ganoderma lucidum, astrágalo, madressilva japonesa e ginseng vermelho.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -880,7 +880,7 @@ window.PRODUCTS = [
     "category": "outros",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Rhizoma drynariae, rhizoma atractylodis, carbonato de cálcio precipitado e extrato de astrágalo",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas Arthropower da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Rhizoma drynariae, rhizoma atractylodis, carbonato de cálcio precipitado e extrato de astrágalo.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -898,7 +898,7 @@ window.PRODUCTS = [
     "category": "outros",
     "spec": "10 peças por saco",
     "ingredients": "Mistura de ingredientes botânicos; consulte a embalagem",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Adesivo para Cuidados dos Ossos da Green World. Apresentação indicada: 10 peças por saco. Consulte a embalagem para conhecer a composição e as indicações.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -916,7 +916,7 @@ window.PRODUCTS = [
     "category": "vitaminas",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Pó de cenoura, betacaroteno e licopeno",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas B-Caroteno & Licopeno da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Pó de cenoura, betacaroteno e licopeno.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -933,7 +933,7 @@ window.PRODUCTS = [
     "category": "digestao",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Pó de aloé vera, extrato de semente de uva e vitamina E",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsulas Aloé Vera da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Pó de aloé vera, extrato de semente de uva e vitamina E.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -951,7 +951,7 @@ window.PRODUCTS = [
     "category": "outros",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "GABA, extratos de ashwagandha, eleuterococo, semente de jujuba, jiaogulan, açafrão e vitamina B6",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Cápsula para Alívio de Ansiedade e Estresse da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui GABA, extratos de ashwagandha, eleuterococo.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -969,7 +969,7 @@ window.PRODUCTS = [
     "category": "digestao",
     "spec": "2,5 g × 20 saquetas",
     "ingredients": "Consulte a embalagem.",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Chá In-Cleansing da Green World. Apresentação indicada: 2,5 g × 20 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -987,7 +987,7 @@ window.PRODUCTS = [
     "category": "outros",
     "spec": "3,5 g × 16 saquetas",
     "ingredients": "Consulte a embalagem.",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Chá JinPure da Green World. Apresentação indicada: 3,5 g × 16 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -1005,7 +1005,7 @@ window.PRODUCTS = [
     "category": "outros",
     "spec": "2,5 g × 20 saquetas",
     "ingredients": "Consulte a embalagem.",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Chá Kuding Plus da Green World. Apresentação indicada: 2,5 g × 20 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -1023,7 +1023,7 @@ window.PRODUCTS = [
     "category": "outros",
     "spec": "2 g × 20 saquetas",
     "ingredients": "Consulte a embalagem.",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Chá Lipid Care da Green World. Apresentação indicada: 2 g × 20 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -1041,7 +1041,7 @@ window.PRODUCTS = [
     "category": "outros",
     "spec": "Consulte a embalagem",
     "ingredients": "Consulte a embalagem.",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Chá de Pólen de Pinheiro da Green World. Consulte a embalagem para conhecer a composição e as indicações.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -1059,7 +1059,7 @@ window.PRODUCTS = [
     "category": "respiratorio",
     "spec": "4 g × 16 saquetas",
     "ingredients": "Consulte a embalagem.",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Chá Clear Lung da Green World. Apresentação indicada: 4 g × 16 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -1077,7 +1077,7 @@ window.PRODUCTS = [
     "category": "vitaminas",
     "spec": "1000 mg × 30 comprimidos",
     "ingredients": "Consulte a embalagem.",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Comprimidos de Zinco (Crianças) da Green World. Apresentação indicada: 1000 mg × 30 comprimidos. Consulte a embalagem para conhecer a composição e as indicações.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -1093,9 +1093,9 @@ window.PRODUCTS = [
     "name": "Comprimidos Multivitamínicos (Crianças)",
     "form": "Comprimidos",
     "category": "vitaminas",
-    "spec": "Consulte a embalagem",
+    "spec": "1000 mg × 30 comprimidos",
     "ingredients": "Consulte a embalagem.",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Multivitamínico Green World em comprimidos para crianças. A embalagem contém 30 comprimidos de 1 g. Consulte a embalagem para verificar a composição e as indicações adequadas à idade.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -1113,7 +1113,7 @@ window.PRODUCTS = [
     "category": "outros",
     "spec": "20 g por saqueta; 300 g por lata",
     "ingredients": "Consulte a embalagem.",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Super Nutrição de Mirtilo da Green World. Apresentação indicada: 20 g por saqueta; 300 g por lata. Consulte a embalagem para conhecer a composição e as indicações.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -1131,7 +1131,7 @@ window.PRODUCTS = [
     "category": "outros",
     "spec": "6 g × 30 saquetas",
     "ingredients": "Consulte a embalagem.",
-    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "overview": "Sumo de Mirtilo com Vitamina C da Green World. Apresentação indicada: 6 g × 30 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
     "benefits": [],
     "usage": [
       "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
@@ -1181,7 +1181,7 @@ window.CATEGORIES = [
   },
   {
     "id": "digestao",
-    "label": "Digestão & Gástrico"
+    "label": "Cuidados Digestivos"
   },
   {
     "id": "respiratorio",
