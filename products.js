@@ -610,8 +610,7 @@ window.PRODUCTS = [
   },
   {
     "id": "ganoderma-plus",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-ganoderma-plus_e9acf875-3ec8-46f0-8662-215fa67810c5.jpg?v=1797574802",
-    "fallbackImage": "images/en-ganoderma-plus.jpg",
+    "image": "images/ganoderma-plus-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas Ganoderma Plus",
     "form": "Cápsulas",
@@ -736,8 +735,8 @@ window.PRODUCTS = [
   },
   {
     "id": "po-medula",
-    "image": "images/en-po-medula.jpg",
-    "illustrative": true,
+    "image": "images/po-medula-original.jpg",
+    "referenceImage": true,
     "name": "Pó Composto de Medula",
     "form": "Pó",
     "category": "vitaminas",
@@ -754,8 +753,7 @@ window.PRODUCTS = [
   },
   {
     "id": "cordyceps-plus",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-cordyceps-plus_571250ba-4503-4f57-8451-dcbe95771bef.jpg?v=1797574802",
-    "fallbackImage": "images/en-cordyceps-plus.jpg",
+    "image": "images/cordyceps-plus-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas Cordyceps Plus",
     "form": "Cápsulas",
