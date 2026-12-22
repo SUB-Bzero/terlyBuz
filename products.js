@@ -241,8 +241,7 @@ window.PRODUCTS = [
   },
   {
     "id": "geleia-real",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-royal-jelly_7a515c63-9650-443b-b3ba-566b7c742c54.jpg?v=1797575039",
-    "fallbackImage": "images/en-geleia-real.jpg",
+    "image": "images/geleia-real-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas de Geléia Real",
     "form": "Cápsulas",
