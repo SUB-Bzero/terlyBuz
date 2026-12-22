@@ -299,9 +299,10 @@
       }
       grid.innerHTML = categories.map(function (c) {
         var items = list.filter(function (p) { return p.category === c.id; });
-        return '<div class="catalog-group-heading"><h3>' + esc(c.label) + '</h3><span>' +
-          items.length + (items.length === 1 ? ' produto' : ' produtos') + '</span></div>' +
-          items.map(cardHTML).join("");
+        return '<section class="catalog-group" aria-labelledby="group-' + esc(c.id) + '">' +
+          '<header class="catalog-group-heading"><h3 id="group-' + esc(c.id) + '">' + esc(c.label) + '</h3>' +
+          '<span>' + items.length + (items.length === 1 ? ' produto' : ' produtos') + '</span></header>' +
+          '<div class="catalog-group-products">' + items.map(cardHTML).join("") + '</div></section>';
       }).join("");
     }
     var empty = $("#emptyState");
