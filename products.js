@@ -75,8 +75,7 @@ window.PRODUCTS = [
   },
   {
     "id": "vigpower",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-vig-power_22ad7e02-3dec-4bc6-b8eb-0bcc1899bc87.jpg?v=1797575037",
-    "fallbackImage": "images/en-vigpower.jpg",
+    "image": "images/vigpower-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas Vigpower",
     "form": "Cápsulas",
@@ -94,8 +93,7 @@ window.PRODUCTS = [
   },
   {
     "id": "vitamina-c",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-vitamin-c_4eddb93d-3df0-4ee8-ab2c-b1f969ed732c.jpg?v=1797575038",
-    "fallbackImage": "images/en-vitamina-c.jpg",
+    "image": "images/vitamina-c-original.jpg",
     "referenceImage": true,
     "name": "Comprimidos de Vitamina C",
     "form": "Comprimidos",
@@ -131,8 +129,7 @@ window.PRODUCTS = [
   },
   {
     "id": "spirulina-plus",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-spirulina-plus_b15e4fbf-3165-4918-8f72-ce77b3770b52.jpg?v=1797575041",
-    "fallbackImage": "images/en-spirulina-plus.jpg",
+    "image": "images/spirulina-plus-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas Spirulina Plus",
     "form": "Cápsulas",
@@ -241,8 +238,7 @@ window.PRODUCTS = [
   },
   {
     "id": "geleia-real",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-royal-jelly_7a515c63-9650-443b-b3ba-566b7c742c54.jpg?v=1797575039",
-    "fallbackImage": "images/en-geleia-real.jpg",
+    "image": "images/geleia-real-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas de Geléia Real",
     "form": "Cápsulas",
@@ -334,12 +330,12 @@ window.PRODUCTS = [
   },
   {
     "id": "multivitaminicos",
-    "image": "images/en-multivitaminicos.jpg",
-    "illustrative": true,
+    "image": "images/multivitaminicos-original.jpg",
+    "referenceImage": true,
     "name": "Comprimidos Multivitamínicos",
     "form": "Comprimidos",
     "category": "vitaminas",
-    "spec": "1000 mg × 100 cápsulas",
+    "spec": "1000 mg × 100 comprimidos",
     "ingredients": "Vitaminas A, B1, B2, B6, B12, C, D, E, ácido fólico, niacina, carbonato de cálcio moído, estearato de magnésio",
     "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
     "benefits": [],
@@ -389,8 +385,7 @@ window.PRODUCTS = [
   },
   {
     "id": "rins-homem",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-kidney-tonifying-men_417ea151-47ef-4ebb-bc24-cb5ab835419a.jpg?v=1797575039",
-    "fallbackImage": "images/en-rins-homem.jpg",
+    "image": "images/rins-homem-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas de Tonificação de Rins (Homem)",
     "form": "Cápsulas",
@@ -408,8 +403,7 @@ window.PRODUCTS = [
   },
   {
     "id": "rins-mulher",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-kidney-tonifying-women_63b8bdfd-a01d-4b64-aec8-c4a9ce4d08da.jpg?v=1797575039",
-    "fallbackImage": "images/en-rins-mulher.jpg",
+    "image": "images/rins-mulher-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas de Tonificação de Rins (Mulheres)",
     "form": "Cápsulas",
@@ -427,8 +421,7 @@ window.PRODUCTS = [
   },
   {
     "id": "lecitina",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-soybean-lecithin_74fd0bf5-3dbd-4b82-90d4-7f99b6ba85e1.jpg?v=1797575037",
-    "fallbackImage": "images/en-lecitina.jpg",
+    "image": "images/lecitina-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas Lecitina",
     "form": "Cápsulas",
@@ -520,8 +513,8 @@ window.PRODUCTS = [
   },
   {
     "id": "jinpure",
-    "image": "images/en-jinpure.jpg",
-    "illustrative": true,
+    "image": "images/jinpure-original.jpg",
+    "referenceImage": true,
     "name": "Cápsula JinPure",
     "form": "Cápsulas",
     "category": "respiratorio",
@@ -538,8 +531,7 @@ window.PRODUCTS = [
   },
   {
     "id": "ginkgo-biloba",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-ginkgo-biloba_1e3ad7af-5441-4219-9b8f-b7a9579b6a88.jpg?v=1797575040",
-    "fallbackImage": "images/en-ginkgo-biloba.jpg",
+    "image": "images/ginkgo-biloba-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas Ginkgo Biloba",
     "form": "Cápsulas",
@@ -610,8 +602,7 @@ window.PRODUCTS = [
   },
   {
     "id": "ganoderma-plus",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-ganoderma-plus_e9acf875-3ec8-46f0-8662-215fa67810c5.jpg?v=1797574802",
-    "fallbackImage": "images/en-ganoderma-plus.jpg",
+    "image": "images/ganoderma-plus-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas Ganoderma Plus",
     "form": "Cápsulas",
@@ -629,7 +620,8 @@ window.PRODUCTS = [
   },
   {
     "id": "oleo-alho",
-    "image": "images/oleo-alho.jpg",
+    "image": "images/oleo-alho-original.jpg",
+    "referenceImage": true,
     "name": "Cápsulas de Óleo de Alho",
     "form": "Cápsulas",
     "category": "coracao",
@@ -646,8 +638,8 @@ window.PRODUCTS = [
   },
   {
     "id": "danshen-combo",
-    "image": "images/en-danshen-combo.jpg",
-    "illustrative": true,
+    "image": "images/danshen-combo-original.jpg",
+    "referenceImage": true,
     "name": "Cápsulas Danshen Combo",
     "form": "Cápsulas",
     "category": "coracao",
@@ -736,8 +728,8 @@ window.PRODUCTS = [
   },
   {
     "id": "po-medula",
-    "image": "images/en-po-medula.jpg",
-    "illustrative": true,
+    "image": "images/po-medula-original.jpg",
+    "referenceImage": true,
     "name": "Pó Composto de Medula",
     "form": "Pó",
     "category": "vitaminas",
@@ -754,8 +746,7 @@ window.PRODUCTS = [
   },
   {
     "id": "cordyceps-plus",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-cordyceps-plus_571250ba-4503-4f57-8451-dcbe95771bef.jpg?v=1797574802",
-    "fallbackImage": "images/en-cordyceps-plus.jpg",
+    "image": "images/cordyceps-plus-original.jpg",
     "referenceImage": true,
     "name": "Cápsulas Cordyceps Plus",
     "form": "Cápsulas",
@@ -827,8 +818,8 @@ window.PRODUCTS = [
   },
   {
     "id": "calcio-capsulas",
-    "image": "images/en-calcio-capsulas.jpg",
-    "illustrative": true,
+    "image": "images/calcio-capsulas-original.jpg",
+    "referenceImage": true,
     "name": "Cálcio em Cápsulas",
     "form": "Cápsulas",
     "category": "vitaminas",
@@ -967,6 +958,186 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#1e6b3a",
+    "price": null
+  },
+  {
+    "id": "cha-in-cleansing",
+    "image": "images/cha-in-cleansing-original.jpg",
+    "referenceImage": true,
+    "name": "Chá In-Cleansing",
+    "form": "Chá",
+    "category": "digestao",
+    "spec": "2,5 g × 20 saquetas",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "cha-jinpure",
+    "image": "images/cha-jinpure-original.jpg",
+    "referenceImage": true,
+    "name": "Chá JinPure",
+    "form": "Chá",
+    "category": "outros",
+    "spec": "3,5 g × 16 saquetas",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "cha-kuding-plus",
+    "image": "images/cha-kuding-plus-original.jpg",
+    "referenceImage": true,
+    "name": "Chá Kuding Plus",
+    "form": "Chá",
+    "category": "outros",
+    "spec": "2,5 g × 20 saquetas",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "cha-lipid-care",
+    "image": "images/cha-lipid-care-original.jpg",
+    "referenceImage": true,
+    "name": "Chá Lipid Care",
+    "form": "Chá",
+    "category": "outros",
+    "spec": "2 g × 20 saquetas",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "cha-polen-pinheiro",
+    "image": "images/cha-polen-pinheiro-original.jpg",
+    "referenceImage": true,
+    "name": "Chá de Pólen de Pinheiro",
+    "form": "Chá",
+    "category": "outros",
+    "spec": "Consulte a embalagem",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "cha-clear-lung",
+    "image": "images/cha-clear-lung-original.jpg",
+    "referenceImage": true,
+    "name": "Chá Clear Lung",
+    "form": "Chá",
+    "category": "respiratorio",
+    "spec": "4 g × 16 saquetas",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "zinco-criancas",
+    "image": "images/zinco-criancas-original.jpg",
+    "referenceImage": true,
+    "name": "Comprimidos de Zinco (Crianças)",
+    "form": "Comprimidos",
+    "category": "vitaminas",
+    "spec": "1000 mg × 30 comprimidos",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "multivitaminicos-criancas",
+    "image": "images/multivitaminicos-criancas-original.jpg",
+    "referenceImage": true,
+    "name": "Comprimidos Multivitamínicos (Crianças)",
+    "form": "Comprimidos",
+    "category": "vitaminas",
+    "spec": "Consulte a embalagem",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "super-nutricao-mirtilo",
+    "image": "images/super-nutricao-mirtilo-original.jpg",
+    "referenceImage": true,
+    "name": "Super Nutrição de Mirtilo",
+    "form": "Bebida sólida",
+    "category": "outros",
+    "spec": "20 g por saqueta; 300 g por lata",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "sumo-mirtilo-vitamina-c",
+    "image": "images/sumo-mirtilo-vitamina-c-original.jpg",
+    "referenceImage": true,
+    "name": "Sumo de Mirtilo com Vitamina C",
+    "form": "Bebida sólida",
+    "category": "outros",
+    "spec": "6 g × 30 saquetas",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
     "price": null
   }
 ];
