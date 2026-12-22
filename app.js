@@ -250,24 +250,19 @@
   function cardHTML(p) {
     var fav = state.favs.indexOf(p.id) !== -1;
     return '<article class="product-card" data-id="' + esc(p.id) + '">' +
-      '<div class="product-visual">' + badgeHTML(p) +
-        '<button class="fav-btn" data-fav="' + esc(p.id) + '" aria-pressed="' + fav +
-        '" aria-label="Guardar favorito">♥</button>' +
+      '<div class="product-visual">' +
+        '<button type="button" class="fav-btn" data-fav="' + esc(p.id) + '" aria-pressed="' + fav +
+        '" aria-label="' + (fav ? 'Remover dos' : 'Guardar nos') + ' favoritos: ' + esc(p.name) + '">♥</button>' +
         visualHTML(p) +
-      "</div>" +
+        (p.referenceImage ? '<span class="illustration-note">Imagem de referência</span>' : (p.illustrative ? '<span class="illustration-note">Imagem ilustrativa</span>' : '')) +
+      '</div>' +
       '<div class="product-body">' +
-        '<div class="product-meta"><span class="tag">' + esc(catLabel(p.category)) + '</span>' +
-        '<span class="tag tag-form">' + esc(p.form || "") + "</span></div>" +
-        '<h3 class="product-name">' + esc(p.name) + "</h3>" +
-        '<p class="product-spec">' + esc(p.spec || "") + "</p>" +
-        (p.referenceImage ? '<p class="illustration-note">Imagem de referência; embalagem pode variar.</p>' : (p.illustrative ? '<p class="illustration-note">Imagem ilustrativa gerada por IA</p>' : '')) +
-        '<p class="product-overview">' + esc(p.overview || "") + "</p>" +
-        '<p class="product-price">' + esc(formatPrice(p.price)) + "</p>" +
+        '<h3 class="product-name"><button type="button" data-details="' + esc(p.id) + '" aria-label="Ver detalhes de ' + esc(p.name) + '">' + esc(p.name) + '</button></h3>' +
+        '<p class="product-price">' + esc(formatPrice(p.price)) + '</p>' +
         '<div class="product-actions">' +
-          '<button class="btn btn-ghost btn-sm" data-details="' + esc(p.id) + '">Detalhes</button>' +
-          '<button class="btn btn-primary btn-sm" data-add="' + esc(p.id) + '">Adicionar</button>' +
-        "</div>" +
-      "</div></article>";
+          '<button type="button" class="btn btn-primary btn-sm" data-add="' + esc(p.id) + '">Adicionar ao carrinho</button>' +
+        '</div>' +
+      '</div></article>';
   }
 
   function renderFeatured() {
