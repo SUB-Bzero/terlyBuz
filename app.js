@@ -174,16 +174,25 @@
     var cats = (window.CATEGORIES || []).filter(function (c) { return c.id !== "todos"; });
     grid.innerHTML = cats.map(function (c) {
       var n = PRODUCTS.filter(function (p) { return p.category === c.id; }).length;
-      return '<button class="cat-card" data-cat="' + esc(c.id) + '">' +
-        '<span class="cat-icon" aria-hidden="true">✳</span><span class="cat-arrow" aria-hidden="true">↗</span>' +
+      return '<button type="button" class="cat-card" data-cat="' + esc(c.id) + '" aria-label="Ver ' + esc(c.label) + ', ' + n + (n === 1 ? ' produto' : ' produtos') + '">' +
+        '<span class="cat-icon" aria-hidden="true">' + (CAT_ICONS[c.id] || '✳') + '</span><span class="cat-arrow" aria-hidden="true">↗</span>' +
         "<strong>" + esc(c.label) + "</strong>" +
         "<span>" + n + (n === 1 ? " produto" : " produtos") + "</span></button>";
     }).join("");
     $$(".cat-card", grid).forEach(function (btn) {
       btn.addEventListener("click", function () {
+        // Uma nova escolha a partir dos cartões começa sem filtros escondidos.
+        state.query = ""; state.favOnly = false;
+        var headerSearch = $("#searchInput"), catalogSearch = $("#catalogSearch"), favToggle = $("#favToggle");
+        if (headerSearch) headerSearch.value = "";
+        if (catalogSearch) catalogSearch.value = "";
+        if (favToggle) favToggle.setAttribute("aria-pressed", "false");
         setCategory(btn.getAttribute("data-cat"));
-        var target = $("#produtos");
-        if (target) target.scrollIntoView({ behavior: "smooth" });
+        var title = $("#categoryPickerTitle");
+        if (title) { title.setAttribute("tabindex", "-1"); title.focus({ preventScroll: true }); }
+        var firstHeading = $(".catalog-group-heading", $("#productGrid"));
+        var target = firstHeading || $("#productGrid");
+        if (target) target.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
       });
     });
   }
@@ -195,11 +204,18 @@
     var cats = window.CATEGORIES || [{ id: "todos", label: "Todos" }];
     box.innerHTML = cats.map(function (c) {
       var sel = state.category === c.id;
-      return '<button class="pill" role="tab" data-cat="' + esc(c.id) +
-        '" aria-selected="' + sel + '">' + esc(c.label) + "</button>";
+      var count = c.id === "todos" ? PRODUCTS.length : PRODUCTS.filter(function (p) { return p.category === c.id; }).length;
+      return '<button type="button" class="pill" data-cat="' + esc(c.id) +
+        '" aria-pressed="' + sel + '"><span>' + esc(c.id === "todos" ? "Todas as categorias" : c.label) +
+        '</span><span class="category-count">' + count + (count === 1 ? ' produto' : ' produtos') + '</span></button>';
     }).join("");
     $$(".pill", box).forEach(function (btn) {
-      btn.addEventListener("click", function () { setCategory(btn.getAttribute("data-cat")); });
+      btn.addEventListener("click", function () {
+        var id = btn.getAttribute("data-cat");
+        setCategory(id);
+        var active = $$(".pill", box).filter(function (item) { return item.getAttribute("data-cat") === id; })[0];
+        if (active) active.focus({ preventScroll: true });
+      });
     });
   }
 
@@ -210,15 +226,19 @@
   }
 
   /* ---------- Listagem de produtos ---------- */
+  function searchText(value) {
+    return String(value || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  }
+
   function filtered() {
-    var q = state.query.trim().toLowerCase();
+    var q = searchText(state.query.trim());
     var list = PRODUCTS.filter(function (p) {
       if (state.category !== "todos" && p.category !== state.category) return false;
       if (state.favOnly && state.favs.indexOf(p.id) === -1) return false;
       if (q) {
         var hay = [p.name, p.form, p.spec, p.ingredients, p.overview, catLabel(p.category)]
-          .concat(p.benefits || []).join(" ").toLowerCase();
-        if (hay.indexOf(q) === -1) return false;
+          .concat(p.benefits || []).join(" ");
+        if (searchText(hay).indexOf(q) === -1) return false;
       }
       return true;
     });
@@ -383,7 +403,8 @@
     }
     var lines = ids.map(function (id, i) {
       var p = byId[id];
-      return (i + 1) + ". " + p.name + " (" + (p.spec || "") + ") x" + state.cart[id];
+      return (i + 1) + ". " + p.name + (p.spec ? " (" + p.spec + ")" : "") +
+        " x" + state.cart[id] + " — Preço unitário: " + formatPrice(p.price);
     });
     var msg = "Olá! Quero fazer um pedido:\n\n" + lines.join("\n") +
       "\n\nPreço final e entrega: por favor confirmem comigo. Obrigado(a)!";
@@ -406,7 +427,9 @@
     var body = $("#modalBody"), bd = $("#modalBackdrop");
     if (!body || !bd) return;
     var fav = state.favs.indexOf(id) !== -1;
-    var waMsg = "Olá! Tenho interesse no produto: " + p.name + " (" + (p.spec || "") + "). Podem dar-me o preço e mais informações?";
+    var waMsg = "Olá! Tenho interesse no produto: " + p.name +
+      (p.spec ? " (" + p.spec + ")" : "") + ".\nPreço unitário: " + formatPrice(p.price) +
+      ".\nPodem confirmar o preço e dar-me mais informações?";
     var shareUrl = CONFIG.siteUrl + "#produto-" + encodeURIComponent(id);
     body.innerHTML =
       '<div class="modal-grid">' +
@@ -506,10 +529,15 @@
       st.setAttribute("aria-expanded", String(open));
       if (open && si) si.focus();
     });
-    if (si) si.addEventListener("input", function () {
-      state.query = si.value;
+    var catalogSearch = $("#catalogSearch");
+    function updateSearch(value, source) {
+      state.query = value;
+      if (si && source !== si) si.value = value;
+      if (catalogSearch && source !== catalogSearch) catalogSearch.value = value;
       renderProducts();
-    });
+    }
+    if (si) si.addEventListener("input", function () { updateSearch(si.value, si); });
+    if (catalogSearch) catalogSearch.addEventListener("input", function () { updateSearch(catalogSearch.value, catalogSearch); });
     if (si) si.addEventListener("keydown", function (e) {
       if (e.key === "Enter") {
         e.preventDefault();
@@ -544,6 +572,7 @@
     if (cf) cf.addEventListener("click", function () {
       state.category = "todos"; state.query = ""; state.favOnly = false;
       if (si) si.value = "";
+      if (catalogSearch) catalogSearch.value = "";
       if (ft) ft.setAttribute("aria-pressed", "false");
       renderPills(); renderProducts();
     });
