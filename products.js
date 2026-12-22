@@ -1181,7 +1181,7 @@ window.CATEGORIES = [
   },
   {
     "id": "digestao",
-    "label": "Digestão & Gástrico"
+    "label": "Cuidados Digestivos"
   },
   {
     "id": "respiratorio",
