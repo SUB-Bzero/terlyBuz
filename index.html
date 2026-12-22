@@ -24,8 +24,8 @@
 <meta name="twitter:image" content="https://terlybuz.vercel.app/images/social-cover.jpg">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="styles.css?v=202612-detalhes" as="style">
-<link rel="stylesheet" href="styles.css?v=202612-detalhes">
+<link rel="preload" href="styles.css?v=202612-grupos-acessiveis" as="style">
+<link rel="stylesheet" href="styles.css?v=202612-grupos-acessiveis">
 
 <!-- ============================================================
      TRACKING (opcional — preencha os IDs em app.js > CONFIG)
@@ -161,8 +161,17 @@
         <p id="resultCount" role="status"></p>
       </div>
 
+      <div class="catalog-help">
+        <label for="catalogSearch">Pesquisar produtos</label>
+        <p id="catalogSearchHelp">Escreva o nome do produto ou escolha uma categoria abaixo.</p>
+        <input id="catalogSearch" type="search" placeholder="Ex.: vitamina, chá ou spirulina" autocomplete="off" aria-describedby="catalogSearchHelp">
+      </div>
       <div class="toolbar">
-        <div class="filter-pills" id="filterPills" role="tablist" aria-label="Filtrar por categoria"></div>
+        <div class="category-picker" role="group" aria-labelledby="categoryPickerTitle">
+          <h3 id="categoryPickerTitle">Escolha uma categoria</h3>
+          <p>Toque numa categoria para ver os respetivos produtos.</p>
+          <div class="filter-pills" id="filterPills"></div>
+        </div>
         <div class="toolbar-right">
           <label class="sr-only" for="sortSelect">Ordenar produtos</label>
           <select id="sortSelect">
@@ -320,6 +329,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
 <script src="products.js?v=202612-detalhes" defer></script>
-<script src="app.js?v=202612-precos-whatsapp" defer></script>
+<script src="app.js?v=202612-grupos-acessiveis" defer></script>
 </body>
 </html>
