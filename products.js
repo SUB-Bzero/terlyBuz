@@ -57,7 +57,7 @@ window.PRODUCTS = [
   },
   {
     "id": "pilulas-limpeza-utero",
-    "image": "images/en-pilulas-limpeza-utero.jpg",
+    "image": "images/en-pilulas-limpeza-utero.jpg?v=202612-packaging-variants",
     "illustrative": true,
     "name": "Pílulas de Limpeza de Útero",
     "form": "Pílulas",
@@ -420,7 +420,7 @@ window.PRODUCTS = [
   },
   {
     "id": "cafe-ganoderma",
-    "image": "images/en-cafe-ganoderma.jpg",
+    "image": "images/en-cafe-ganoderma.jpg?v=202612-packaging-variants",
     "illustrative": true,
     "name": "Café Ganoderma",
     "form": "Bebida sólida",
@@ -492,7 +492,7 @@ window.PRODUCTS = [
   },
   {
     "id": "detox-pad",
-    "image": "images/en-detox-pad.jpg",
+    "image": "images/en-detox-pad.jpg?v=202612-packaging-variants",
     "illustrative": true,
     "name": "Penso de Desintoxicação (Detox Pad)",
     "form": "Penso",
@@ -601,7 +601,7 @@ window.PRODUCTS = [
   },
   {
     "id": "adesivo-ossos",
-    "image": "images/en-adesivo-ossos.jpg",
+    "image": "images/en-adesivo-ossos.jpg?v=202612-packaging-variants",
     "illustrative": true,
     "name": "Adesivo para Cuidados dos Ossos",
     "form": "Adesivo",
