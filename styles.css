@@ -422,3 +422,95 @@ body{font-family:Arial,Helvetica,sans-serif;letter-spacing:.005em;background:#fb
   .catalog-group-heading{scroll-margin-top:86px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cat-card,.pill{transition:none!important}}
+
+/* Premium earthy direction: restrained forest, warm sand, sage and terracotta. */
+:root{
+  --green-950:#1b3b22;
+  --green-900:#24492c;
+  --green-800:#31583a;
+  --green-700:#3d6747;
+  --green-600:#52765a;
+  --green-500:#6e8b71;
+  --lime:#a8b99c;
+  --lime-soft:#e7ece2;
+  --cream:#f8f6f0;
+  --paper:#fffefa;
+  --ink:#25352a;
+  --muted:#59665a;
+  --line:#e2e3d8;
+  --amber:#a8583d;
+  --radius:10px;
+  --shadow:0 14px 38px rgba(27,59,34,.08);
+  --shadow-sm:0 5px 18px rgba(27,59,34,.055);
+}
+body{font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;letter-spacing:0;background:#f8f6f0;color:#25352a}
+button,input,select{font-family:inherit}
+a{color:#31583a}
+:focus-visible{outline:3px solid #a8583d;outline-offset:3px}
+.topbar{background:#1b3b22;color:#f4f1e7}
+.site-header{background:rgba(248,246,240,.97);border-color:#e2e3d8}
+.brand-mark{border-color:#b5c0ae;color:#1b3b22}
+.hero{background:#ebece3}
+.hero h1,.section-head h2,.cta-banner h3,.step-card h3,.catalog-group-heading h3,.product-name,.drawer-head h2,.modal h2,.modal h3{font-family:Inter,"Segoe UI",system-ui,sans-serif;font-weight:650;letter-spacing:-.035em}
+.hero h1{color:#1b3b22;line-height:1.05}
+.hero h1 em,.section-head h2 em{font-style:normal;color:#71866f}
+.hero .lead{color:#4e5f51}
+.hero-text-link{color:#1b3b22;border-color:#aeb9a9}
+.hero-bottom-mark,.eyebrow-line{color:#a8583d;background:#a8583d}
+.service-strip{background:#fffefa;border-color:#e2e3d8}
+.service-inner span{color:#435447}
+.service-inner b{color:#a8583d}
+.section-alt{background:#efeee6}
+.section-head h2{color:#1b3b22}
+.section-head p:not(.eyebrow){font-size:.96rem;color:#59665a}
+.eyebrow{color:#a8583d}
+.cat-grid{gap:12px;background:transparent;border:0}
+.cat-card{background:#fffefa;border:1px solid #e0e2d7;border-radius:10px;min-height:168px;box-shadow:0 5px 18px rgba(27,59,34,.035);transition:border-color .18s,background .18s,transform .18s}
+.cat-card:hover{background:#f1f1e9;transform:translateY(-2px)}
+.cat-card .cat-icon{color:#71866f}
+.cat-card .cat-arrow{color:#a8583d}
+.product-visual{background:#f1f0e9;border-color:#e4e2d8;border-radius:9px}
+.product-card{padding-bottom:14px}
+.product-name{font-family:inherit;font-weight:650;color:#1b3b22;letter-spacing:-.02em}
+.product-meta{color:#526a55}
+.tag{color:#3d6747}
+.tag-form{color:#687469}
+.product-price{color:#1b3b22;font-weight:700}
+.product-overview{color:#526055;line-height:1.65}
+.product-actions .btn{border-radius:6px}
+.btn{border-radius:6px}
+.btn-primary{background:#1b3b22;box-shadow:none}
+.btn-primary:hover{background:#31583a}
+.btn-whats{background:#52765a}
+.btn-ghost{border-color:#bdc9b9;color:#1b3b22}
+.btn-ghost:hover{background:#edf0e8}
+.fav-btn{color:#a8583d}
+.badge{background:#e8e8dc;color:#31583a}
+.badge-bestseller{background:#e8e8dc;color:#31583a}
+.badge-novo{background:#f0e2da;color:#8b4d37}
+.catalog-help label,.category-picker h3{color:#1b3b22}
+.catalog-help p,.category-picker>p{color:#526055}
+.catalog-help input{border-color:#9aaa97;background:#fffefa}
+.catalog-help input:focus-visible{border-color:#1b3b22;outline-color:#a8583d}
+.pill{border-color:#b5c2b0;background:#fffefa;color:#1b3b22;border-radius:7px}
+.pill .category-count{color:#596b5b}
+.pill[aria-pressed="true"]{background:#1b3b22;border-color:#1b3b22}
+.pill:hover{background:#eff1e9}
+.pill[aria-pressed="true"]:hover{background:#31583a}
+.catalog-group-heading{border-color:#cdd5c9;color:#1b3b22}
+.catalog-group-heading h3{font-family:inherit;font-weight:650;letter-spacing:-.025em}
+.catalog-group-heading span{color:#59665a}
+.step-card{background:#fffefa;border-color:#e2e3d8;border-radius:9px}
+.step-num{background:#e7ece2;color:#1b3b22}
+.cta-banner{background:#1b3b22;border-radius:10px}
+.cta-banner h3{color:#fffefa}
+.cta-banner p{color:#e2e9df}
+.faq-list details{background:transparent}
+.faq-list summary{color:#1b3b22}
+.site-footer{background:#1b3b22}
+.wa-float{background:#52765a}
+.modal,.cart-drawer{border-radius:10px}
+@media(max-width:639px){
+  .cat-card{min-height:148px}
+  .section-head p:not(.eyebrow){font-size:.94rem}
+}
