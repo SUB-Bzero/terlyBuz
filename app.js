@@ -383,7 +383,8 @@
     }
     var lines = ids.map(function (id, i) {
       var p = byId[id];
-      return (i + 1) + ". " + p.name + " (" + (p.spec || "") + ") x" + state.cart[id];
+      return (i + 1) + ". " + p.name + (p.spec ? " (" + p.spec + ")" : "") +
+        " x" + state.cart[id] + " — Preço unitário: " + formatPrice(p.price);
     });
     var msg = "Olá! Quero fazer um pedido:\n\n" + lines.join("\n") +
       "\n\nPreço final e entrega: por favor confirmem comigo. Obrigado(a)!";
@@ -406,7 +407,9 @@
     var body = $("#modalBody"), bd = $("#modalBackdrop");
     if (!body || !bd) return;
     var fav = state.favs.indexOf(id) !== -1;
-    var waMsg = "Olá! Tenho interesse no produto: " + p.name + " (" + (p.spec || "") + "). Podem dar-me o preço e mais informações?";
+    var waMsg = "Olá! Tenho interesse no produto: " + p.name +
+      (p.spec ? " (" + p.spec + ")" : "") + ".\nPreço unitário: " + formatPrice(p.price) +
+      ".\nPodem confirmar o preço e dar-me mais informações?";
     var shareUrl = CONFIG.siteUrl + "#produto-" + encodeURIComponent(id);
     body.innerHTML =
       '<div class="modal-grid">' +
