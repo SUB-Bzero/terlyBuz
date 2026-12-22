@@ -959,6 +959,186 @@ window.PRODUCTS = [
     "badge": null,
     "color": "#1e6b3a",
     "price": null
+  },
+  {
+    "id": "cha-in-cleansing",
+    "image": "images/cha-in-cleansing-original.jpg",
+    "referenceImage": true,
+    "name": "Chá In-Cleansing",
+    "form": "Chá",
+    "category": "digestao",
+    "spec": "2,5 g × 20 saquetas",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "cha-jinpure",
+    "image": "images/cha-jinpure-original.jpg",
+    "referenceImage": true,
+    "name": "Chá JinPure",
+    "form": "Chá",
+    "category": "outros",
+    "spec": "3,5 g × 16 saquetas",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "cha-kuding-plus",
+    "image": "images/cha-kuding-plus-original.jpg",
+    "referenceImage": true,
+    "name": "Chá Kuding Plus",
+    "form": "Chá",
+    "category": "outros",
+    "spec": "2,5 g × 20 saquetas",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "cha-lipid-care",
+    "image": "images/cha-lipid-care-original.jpg",
+    "referenceImage": true,
+    "name": "Chá Lipid Care",
+    "form": "Chá",
+    "category": "outros",
+    "spec": "2 g × 20 saquetas",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "cha-polen-pinheiro",
+    "image": "images/cha-polen-pinheiro-original.jpg",
+    "referenceImage": true,
+    "name": "Chá de Pólen de Pinheiro",
+    "form": "Chá",
+    "category": "outros",
+    "spec": "Consulte a embalagem",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "cha-clear-lung",
+    "image": "images/cha-clear-lung-original.jpg",
+    "referenceImage": true,
+    "name": "Chá Clear Lung",
+    "form": "Chá",
+    "category": "respiratorio",
+    "spec": "4 g × 16 saquetas",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "zinco-criancas",
+    "image": "images/zinco-criancas-original.jpg",
+    "referenceImage": true,
+    "name": "Comprimidos de Zinco (Crianças)",
+    "form": "Comprimidos",
+    "category": "vitaminas",
+    "spec": "1000 mg × 30 comprimidos",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "multivitaminicos-criancas",
+    "image": "images/multivitaminicos-criancas-original.jpg",
+    "referenceImage": true,
+    "name": "Comprimidos Multivitamínicos (Crianças)",
+    "form": "Comprimidos",
+    "category": "vitaminas",
+    "spec": "Consulte a embalagem",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "super-nutricao-mirtilo",
+    "image": "images/super-nutricao-mirtilo-original.jpg",
+    "referenceImage": true,
+    "name": "Super Nutrição de Mirtilo",
+    "form": "Bebida sólida",
+    "category": "outros",
+    "spec": "20 g por saqueta; 300 g por lata",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
+  },
+  {
+    "id": "sumo-mirtilo-vitamina-c",
+    "image": "images/sumo-mirtilo-vitamina-c-original.jpg",
+    "referenceImage": true,
+    "name": "Sumo de Mirtilo com Vitamina C",
+    "form": "Bebida sólida",
+    "category": "outros",
+    "spec": "6 g × 30 saquetas",
+    "ingredients": "Consulte a embalagem.",
+    "overview": "Produto Green World. Consulte as especificações e a embalagem para mais informações.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#1f7a3a",
+    "price": null
   }
 ];
 
