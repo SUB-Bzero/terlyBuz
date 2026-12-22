@@ -89,7 +89,7 @@
 
   function badgeHTML(p) {
     if (!p.badge) return "";
-    var label = p.badge === "bestseller" ? "Mais vendido" : (p.badge === "novo" ? "Novo" : p.badge);
+    var label = p.badge === "bestseller" ? "Seleção" : (p.badge === "novo" ? "Novo" : p.badge);
     return '<span class="badge badge-' + esc(p.badge) + '">' + esc(label) + "</span>";
   }
 
@@ -160,7 +160,7 @@
     grid.innerHTML = cats.map(function (c) {
       var n = PRODUCTS.filter(function (p) { return p.category === c.id; }).length;
       return '<button class="cat-card" data-cat="' + esc(c.id) + '">' +
-        '<span class="cat-icon" aria-hidden="true">' + (CAT_ICONS[c.id] || "🌿") + "</span>" +
+        '<span class="cat-icon" aria-hidden="true">✳</span><span class="cat-arrow" aria-hidden="true">↗</span>' +
         "<strong>" + esc(c.label) + "</strong>" +
         "<span>" + n + (n === 1 ? " produto" : " produtos") + "</span></button>";
     }).join("");
