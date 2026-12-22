@@ -297,6 +297,7 @@
   }
 
   function renderCart() {
+    updateCheckoutLink();
     var body = $("#cartBody");
     if (!body) return;
     var ids = Object.keys(state.cart);
@@ -332,17 +333,34 @@
     document.body.style.overflow = "";
   }
 
-  function checkout() {
-    var ids = Object.keys(state.cart);
-    if (!ids.length) { toast("O carrinho está vazio"); return; }
+  function updateCheckoutLink() {
+    var link = $("#checkoutWhats");
+    if (!link) return;
+    var ids = Object.keys(state.cart).filter(function (id) {
+      return byId[id] && Number(state.cart[id]) > 0;
+    });
+    if (!ids.length) {
+      link.setAttribute("href", "#");
+      link.setAttribute("aria-disabled", "true");
+      return;
+    }
     var lines = ids.map(function (id, i) {
       var p = byId[id];
-      return (i + 1) + ". " + (p ? p.name : id) + " (" + (p ? p.spec : "") + ") x" + state.cart[id];
+      return (i + 1) + ". " + p.name + " (" + (p.spec || "") + ") x" + state.cart[id];
     });
     var msg = "Olá! Quero fazer um pedido:\n\n" + lines.join("\n") +
       "\n\nPreço final e entrega: por favor confirmem comigo. Obrigado(a)!";
+    link.href = waLink(msg);
+    link.setAttribute("aria-disabled", "false");
+  }
+
+  function checkout(e) {
+    if (e.currentTarget.getAttribute("aria-disabled") === "true") {
+      e.preventDefault();
+      toast("O carrinho está vazio");
+      return;
+    }
     track("InitiateCheckout", { num_items: cartCount() });
-    window.open(waLink(msg), "_blank", "noopener");
   }
 
   /* ---------- Modal do produto ---------- */
