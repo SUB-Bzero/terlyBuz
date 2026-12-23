@@ -174,9 +174,11 @@
   function renderCategories() {
     var grid = $("#catGrid");
     if (!grid) return;
-    var cats = (window.CATEGORIES || []).filter(function (c) { return c.id !== "todos"; });
+    var cats = (window.CATEGORIES || []).map(function (c) {
+      return c.id === "todos" ? { id: "todos", label: "Todas as categorias" } : c;
+    });
     grid.innerHTML = cats.map(function (c) {
-      var n = PRODUCTS.filter(function (p) { return p.category === c.id; }).length;
+      var n = c.id === "todos" ? PRODUCTS.length : PRODUCTS.filter(function (p) { return p.category === c.id; }).length;
       return '<button type="button" class="cat-card" data-cat="' + esc(c.id) + '" aria-label="Ver ' + esc(c.label) + ', ' + n + (n === 1 ? ' produto' : ' produtos') + '">' +
         '<span class="cat-icon" aria-hidden="true">' + (CAT_ICONS[c.id] || '✳') + '</span><span class="cat-arrow" aria-hidden="true">↗</span>' +
         "<strong>" + esc(c.label) + "</strong>" +
@@ -191,8 +193,6 @@
         if (catalogSearch) catalogSearch.value = "";
         if (favToggle) favToggle.setAttribute("aria-pressed", "false");
         setCategory(btn.getAttribute("data-cat"));
-        var title = $("#categoryPickerTitle");
-        if (title) { title.setAttribute("tabindex", "-1"); title.focus({ preventScroll: true }); }
         var firstHeading = $(".catalog-group-heading", $("#productGrid"));
         var target = firstHeading || $("#productGrid");
         if (target) target.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });

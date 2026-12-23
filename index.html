@@ -143,18 +143,7 @@
   <!-- CATÁLOGO -->
   <section class="section" id="produtos">
     <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">02 / CATÁLOGO COMPLETO</p>
-        <h2>Encontre o seu <em>produto.</em></h2>
-        <p id="resultCount" role="status"></p>
-      </div>
-
       <div class="toolbar">
-        <div class="category-picker" role="group" aria-labelledby="categoryPickerTitle">
-          <h3 id="categoryPickerTitle">Escolha uma categoria</h3>
-          <p>Toque numa categoria para ver os respetivos produtos.</p>
-          <div class="filter-pills" id="filterPills"></div>
-        </div>
         <div class="toolbar-right">
           <label class="sr-only" for="sortSelect">Ordenar produtos</label>
           <select id="sortSelect">
@@ -168,7 +157,7 @@
 
       <div class="catalog-help">
         <label for="catalogSearch">Pesquisar produtos</label>
-        <p id="catalogSearchHelp">Escreva o nome do produto ou escolha uma categoria abaixo.</p>
+        <p id="catalogSearchHelp">Pesquise pelo nome ou escolha uma categoria em “O que procura hoje?”.</p>
         <input id="catalogSearch" type="search" placeholder="Ex.: vitamina, chá ou spirulina" autocomplete="off" aria-describedby="catalogSearchHelp">
       </div>
       <div class="product-grid" id="productGrid"></div>
@@ -329,6 +318,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
 <script src="products.js?v=202612-fotos-verificadas" defer></script>
-<script src="app.js?v=202612-fotos-verificadas" defer></script>
+<script src="app.js?v=202612-categorias-principais" defer></script>
 </body>
 </html>
