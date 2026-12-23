@@ -56,6 +56,24 @@ window.PRODUCTS = [
     "price": 10900
   },
   {
+    "id": "vitamina-e",
+    "image": "images/vitamina-e.jpg",
+    "referenceImage": true,
+    "name": "Vitamina E",
+    "form": "Caixa",
+    "category": "vitaminas",
+    "spec": "10 peças / caixa",
+    "ingredients": "Vitamina E. Consulte a embalagem para a composição completa.",
+    "overview": "Vitamina E Green World. Apresentação de 10 peças por caixa, conforme a folha de preços.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#9a402e",
+    "price": 10800
+  },
+  {
     "id": "pilulas-limpeza-utero",
     "image": "images/en-pilulas-limpeza-utero.jpg?v=202612-packaging-variants",
     "illustrative": true,
@@ -474,8 +492,8 @@ window.PRODUCTS = [
   },
   {
     "id": "detox-pad",
-    "image": "images/en-detox-pad.jpg?v=202612-packaging-variants",
-    "illustrative": true,
+    "image": "images/detox-pad-user.jpg?v=202612-real-photo",
+    "referenceImage": true,
     "name": "Penso de Desintoxicação (Detox Pad)",
     "form": "Penso",
     "category": "figado",
@@ -497,7 +515,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Pó Composto de Medula",
     "form": "Pó",
-    "category": "vitaminas",
+    "category": "outros",
     "spec": "24 saquetas / embalagem",
     "ingredients": "Proteína de amendoim, milho, arroz, proteína de soja, cálcio, lecitina de soja, pó de medula e ginseng",
     "overview": "Pó Composto de Medula da Green World. Apresentação indicada: 15 g por saqueta. A composição indicada no catálogo inclui Proteína de amendoim, milho, arroz.",
@@ -529,7 +547,7 @@ window.PRODUCTS = [
   },
   {
     "id": "calcio-capsulas",
-    "image": "images/calcio-capsulas-original.jpg",
+    "image": "images/calcio-capsulas-green-world-reference.png?v=202612-calcium-photo",
     "referenceImage": true,
     "name": "Cálcio em Cápsulas",
     "form": "Cápsulas",
@@ -544,6 +562,25 @@ window.PRODUCTS = [
     "badge": null,
     "color": "#1e6b3a",
     "price": 19800
+  },
+  {
+    "id": "nh-calcio-composto-d3",
+    "image": "images/calcio-composto-d3-nh-reference.jpg?v=202612-nh-coming-soon",
+    "referenceImage": true,
+    "name": "Cálcio Composto com Vitamina D₃ (NH)",
+    "form": "Cápsulas",
+    "category": "vitaminas",
+    "spec": "3 × 10 cápsulas",
+    "ingredients": "Carbonato de cálcio, citrato de cálcio, lactato de cálcio e vitamina D₃, conforme a embalagem apresentada.",
+    "overview": "Produto ainda não disponível em Angola. Preço de venda será confirmado quando chegar.",
+    "benefits": [],
+    "usage": [
+      "Consulte a embalagem quando o produto estiver disponível."
+    ],
+    "badge": null,
+    "color": "#9a5428",
+    "price": null,
+    "comingSoon": true
   },
   {
     "id": "quitosana",
@@ -619,7 +656,7 @@ window.PRODUCTS = [
   },
   {
     "id": "cha-in-cleansing",
-    "image": "images/cha-in-cleansing-original.jpg",
+    "image": "images/cha-in-cleansing-user.jpg?v=202612-real-tea-refs",
     "referenceImage": true,
     "name": "Chá In-Cleansing",
     "form": "Chá",
@@ -657,7 +694,7 @@ window.PRODUCTS = [
   },
   {
     "id": "cha-kuding-plus",
-    "image": "images/cha-kuding-plus-original.jpg",
+    "image": "images/cha-kuding-plus-reference.jpg?v=202612-tea-collage",
     "referenceImage": true,
     "name": "Chá Kuding Plus",
     "form": "Chá",
@@ -675,7 +712,7 @@ window.PRODUCTS = [
   },
   {
     "id": "cha-lipid-care",
-    "image": "images/cha-lipid-care-original.jpg",
+    "image": "images/cha-lipid-care-user.jpg?v=202612-real-tea-refs",
     "referenceImage": true,
     "name": "Chá Lipid Care",
     "form": "Chá",
@@ -693,7 +730,7 @@ window.PRODUCTS = [
   },
   {
     "id": "cha-polen-pinheiro",
-    "image": "images/cha-polen-pinheiro-original.jpg",
+    "image": "images/cha-polen-pinheiro-reference.jpg?v=202612-tea-collage",
     "referenceImage": true,
     "name": "Chá de Pólen de Pinheiro",
     "form": "Chá",
@@ -710,8 +747,26 @@ window.PRODUCTS = [
     "price": 13000
   },
   {
+    "id": "cha-pro-slim",
+    "image": "images/cha-pro-slim-reference.jpg?v=202612-real-tea-refs",
+    "referenceImage": true,
+    "name": "Chá Pro-Slim",
+    "form": "Chá",
+    "category": "chas",
+    "spec": "4 g × 16 saquetas",
+    "ingredients": "Folium Nelumbinis, Semen Cassiae, Semen Raphani, Flos Aurantii e extrato de pólen de pinheiro.",
+    "overview": "Chá Pro-Slim da Green World. Apresentação indicada na folha de preços: 4 g × 16 saquetas.",
+    "benefits": [],
+    "usage": [
+      "Prepare e utilize conforme as instruções da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#76515e",
+    "price": 11000
+  },
+  {
     "id": "cha-clear-lung",
-    "image": "images/cha-clear-lung-original.jpg",
+    "image": "images/cha-clear-lung-reference.jpg?v=202612-tea-collage",
     "referenceImage": true,
     "name": "Chá Clear Lung",
     "form": "Chá",
@@ -726,6 +781,24 @@ window.PRODUCTS = [
     "badge": null,
     "color": "#1f7a3a",
     "price": 12600
+  },
+  {
+    "id": "cha-breast-care",
+    "image": "images/cha-breast-care-reference.jpg?v=202612-real-tea-refs",
+    "referenceImage": true,
+    "name": "Chá Breast Care",
+    "form": "Chá",
+    "category": "chas",
+    "spec": "4 g × 16 saquetas",
+    "ingredients": "Consulte a embalagem para a lista completa de ingredientes.",
+    "overview": "Chá Breast Care da Green World. Apresentação indicada na folha de preços: 4 g × 16 saquetas.",
+    "benefits": [],
+    "usage": [
+      "Prepare e utilize conforme as instruções da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#628f45",
+    "price": 13500
   },
   {
     "id": "zinco-criancas",
@@ -812,7 +885,7 @@ window.CATEGORIES = [
   },
   {
     "id": "vitaminas",
-    "label": "Vitaminas & Minerais"
+    "label": "Vitaminas & Nutrientes"
   },
   {
     "id": "imunidade",

@@ -261,10 +261,9 @@
       '</div>' +
       '<div class="product-body">' +
         '<h3 class="product-name"><button type="button" data-details="' + esc(p.id) + '" aria-label="Ver detalhes de ' + esc(p.name) + '">' + esc(p.name) + '</button></h3>' +
-        '<p class="product-price">' + esc(formatPrice(p.price)) + '</p>' +
-        '<div class="product-actions">' +
-          '<button type="button" class="btn btn-primary btn-sm" data-add="' + esc(p.id) + '">Adicionar ao carrinho</button>' +
-        '</div>' +
+        (p.comingSoon ? '<p class="product-price coming-soon-status">Em breve em Angola</p>' : '<p class="product-price">' + esc(formatPrice(p.price)) + '</p>') +
+        (p.comingSoon ? '<div class="product-actions"><button type="button" class="btn btn-ghost btn-sm" disabled aria-disabled="true">Ainda não disponível</button></div>' :
+          '<div class="product-actions"><button type="button" class="btn btn-primary btn-sm" data-add="' + esc(p.id) + '">Adicionar ao carrinho</button></div>') +
       '</div></article>';
   }
 
@@ -426,7 +425,10 @@
     var body = $("#modalBody"), bd = $("#modalBackdrop");
     if (!body || !bd) return;
     var fav = state.favs.indexOf(id) !== -1;
-    var waMsg = "Olá! Tenho interesse no produto: " + p.name +
+    var waMsg = p.comingSoon ?
+      "Olá! Tenho interesse no produto " + p.name + (p.spec ? " (" + p.spec + ")" : "") +
+      ". Avise-me quando estiver disponível em Angola e confirme o preço." :
+      "Olá! Tenho interesse no produto: " + p.name +
       (p.spec ? " (" + p.spec + ")" : "") + ".\nPreço unitário: " + formatPrice(p.price) +
       ".\nPodem confirmar o preço e dar-me mais informações?";
     var shareUrl = CONFIG.siteUrl + "#produto-" + encodeURIComponent(id);
@@ -439,17 +441,17 @@
           '<h2 id="modalTitle">' + esc(p.name) + "</h2>" +
           '<p class="spec-line">' + esc(p.spec || "") + "</p>" +
           (p.referenceImage ? '<p class="illustration-note">Imagem de referência; a embalagem pode variar.</p>' : (p.illustrative ? '<p class="illustration-note">Imagem ilustrativa gerada por IA; a embalagem real pode ser diferente.</p>' : '')) +
-          '<p class="product-price">' + esc(formatPrice(p.price)) + "</p>" +
+          (p.comingSoon ? '<p class="product-price coming-soon-status">Em breve em Angola · preço a confirmar</p>' : '<p class="product-price">' + esc(formatPrice(p.price)) + "</p>") +
           (p.sensitive ? '<p class="sensitive-note">⚠️ Produto para uma condição de saúde específica. Fale connosco no WhatsApp antes de comprar — não fazemos promessas de cura.</p>' : "") +
           "<h3>Sobre este produto</h3><p>" + esc(p.overview || "") + "</p>" +
           "<h3>Ingredientes</h3><p class=\"ingredients\">" + esc(p.ingredients || "—") + "</p>" +
           '<p class="ingredient-note">Informações do catálogo; confirme a composição no rótulo, especialmente em caso de alergias.</p>' +
           ((p.benefits && p.benefits.length) ? "<h3>Benefícios</h3><ul>" + p.benefits.map(function (b) { return "<li>" + esc(b) + "</li>"; }).join("") + "</ul>" : "") +
           ((p.usage && p.usage.length) ? "<h3>Como usar</h3><ul>" + p.usage.map(function (u) { return "<li>" + esc(u) + "</li>"; }).join("") + "</ul>" : "") +
-          '<div class="modal-actions">' +
-            '<button class="btn btn-primary" data-add="' + esc(id) + '">🛒 Adicionar ao carrinho</button>' +
-            '<a class="btn btn-whats" href="' + esc(waLink(waMsg)) + '" target="_blank" rel="noopener">💬 Pedir pelo WhatsApp</a>' +
-          "</div>" +
+          (p.comingSoon ? '<p class="coming-soon-note">Este produto ainda não está disponível para encomenda em Angola.</p>' +
+            '<div class="modal-actions"><a class="btn btn-whats" href="' + esc(waLink(waMsg)) + '" target="_blank" rel="noopener">💬 Pedir aviso pelo WhatsApp</a></div>' :
+            '<div class="modal-actions"><button class="btn btn-primary" data-add="' + esc(id) + '">🛒 Adicionar ao carrinho</button>' +
+            '<a class="btn btn-whats" href="' + esc(waLink(waMsg)) + '" target="_blank" rel="noopener">💬 Pedir pelo WhatsApp</a></div>') +
           '<div class="share-row">' +
             '<button class="btn btn-ghost btn-sm" data-share="' + esc(id) + '">↗ Partilhar</button>' +
             '<a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(shareUrl) + '">Facebook</a>' +
