@@ -508,7 +508,7 @@ a{color:#31583a}
 .faq-list details{background:transparent}
 .faq-list summary{color:#1b3b22}
 .site-footer{background:#1b3b22}
-.site-footer .brand-mark{background:linear-gradient(135deg,#6f9b4d,#c7dc8a);border:1px solid #d5e7b1;color:#1b3b22;box-shadow:none}
+.site-footer .brand-mark{background:#f8f6f0;border:1px solid #f8f6f0;color:#1b3b22;box-shadow:none}
 .site-footer .brand strong{color:#fff;letter-spacing:.08em}
 .wa-float{background:#52765a}
 .modal,.cart-drawer{border-radius:10px}
