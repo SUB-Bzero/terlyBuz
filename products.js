@@ -126,7 +126,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#c46a8a",
-    "price": 16500
+    "price": 18000
   },
   {
     "id": "prostata",
@@ -473,24 +473,6 @@ window.PRODUCTS = [
     "price": 20280
   },
   {
-    "id": "oleo-peixe",
-    "image": "images/en-oleo-peixe.jpg",
-    "illustrative": true,
-    "name": "Cápsulas de Óleo de Peixe do Alto Mar",
-    "form": "Cápsulas",
-    "category": "coracao",
-    "spec": "100 mg × 100 cápsulas",
-    "ingredients": "Cápsula de Óleo de peixe de alto-mar",
-    "overview": "Cápsulas de Óleo de Peixe do Alto Mar da Green World. Apresentação indicada: 100 mg × 100 cápsulas. A composição indicada no catálogo inclui Cápsula de Óleo de peixe de alto-mar.",
-    "benefits": [],
-    "usage": [
-      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
-    ],
-    "badge": "bestseller",
-    "color": "#2b6a8a",
-    "price": 22500
-  },
-  {
     "id": "detox-pad",
     "image": "images/en-detox-pad.jpg?v=202612-packaging-variants",
     "illustrative": true,
@@ -499,10 +481,11 @@ window.PRODUCTS = [
     "category": "figado",
     "spec": "8 peças / caixa",
     "ingredients": "Vitamina C, extratos botânicos, quitosana, bambu natural, extratos de vinagre",
-    "overview": "Penso de Desintoxicação (Detox Pad) da Green World. Apresentação indicada: 10 peças / pacote. A composição indicada no catálogo inclui Vitamina C, extratos botânicos, quitosana.",
+    "overview": "Penso de Desintoxicação (Detox Pad) da Green World. A ficha do produto indica Vitamina C, extratos botânicos, quitosana, bambu natural e extratos de vinagre.",
     "benefits": [],
     "usage": [
-      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+      "O material fornecido indica uso externo apenas e aplicação na sola dos pés durante o sono.",
+      "Siga as instruções e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
     ],
     "badge": null,
     "color": "#1e6b3a",
@@ -640,7 +623,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Chá In-Cleansing",
     "form": "Chá",
-    "category": "digestao",
+    "category": "chas",
     "spec": "4 g × 16 saquetas",
     "ingredients": "Consulte a embalagem.",
     "overview": "Chá In-Cleansing da Green World. Apresentação indicada: 2,5 g × 20 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
@@ -654,17 +637,19 @@ window.PRODUCTS = [
   },
   {
     "id": "cha-jinpure",
-    "image": "images/cha-jinpure-original.jpg",
+    "image": "images/cha-jinpure-user.jpg?v=202612-jinpure-ref",
     "referenceImage": true,
     "name": "Chá JinPure",
     "form": "Chá",
-    "category": "outros",
+    "category": "chas",
     "spec": "3,5 g × 16 saquetas",
-    "ingredients": "Consulte a embalagem.",
-    "overview": "Chá JinPure da Green World. Apresentação indicada: 3,5 g × 16 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
+    "ingredients": "Flores de madressilva (Lonicera), erva-dente-de-leão, Houttuynia cordata, beldroega, fruto de forsítia, caroço de damasco e chá verde.",
+    "overview": "Chá de ervas JinPure Green World. A composição e a preparação desta ficha foram transcritas do material fornecido.",
     "benefits": [],
     "usage": [
-      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+      "O material fornecido indica infundir 1 saqueta em água fervente durante 5 minutos; a saqueta pode ser preparada novamente.",
+      "O material recomenda uso por adultos e exclui grávidas, lactantes e crianças menores de 4 anos.",
+      "A embalagem indica 1 saqueta por toma, até 3 vezes ao dia antes das refeições. Em caso de dúvida, consulte um profissional de saúde."
     ],
     "badge": null,
     "color": "#1f7a3a",
@@ -676,7 +661,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Chá Kuding Plus",
     "form": "Chá",
-    "category": "outros",
+    "category": "chas",
     "spec": "2,5 g × 20 saquetas",
     "ingredients": "Consulte a embalagem.",
     "overview": "Chá Kuding Plus da Green World. Apresentação indicada: 2,5 g × 20 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
@@ -694,7 +679,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Chá Lipid Care",
     "form": "Chá",
-    "category": "outros",
+    "category": "chas",
     "spec": "2 g × 20 saquetas",
     "ingredients": "Consulte a embalagem.",
     "overview": "Chá Lipid Care da Green World. Apresentação indicada: 2 g × 20 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
@@ -712,7 +697,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Chá de Pólen de Pinheiro",
     "form": "Chá",
-    "category": "outros",
+    "category": "chas",
     "spec": "2 g × 20 saquetas",
     "ingredients": "Consulte a embalagem.",
     "overview": "Chá de Pólen de Pinheiro da Green World. Consulte a embalagem para conhecer a composição e as indicações.",
@@ -730,7 +715,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Chá Clear Lung",
     "form": "Chá",
-    "category": "respiratorio",
+    "category": "chas",
     "spec": "2 g × 20 saquetas",
     "ingredients": "Consulte a embalagem.",
     "overview": "Chá Clear Lung da Green World. Apresentação indicada: 4 g × 16 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
@@ -820,6 +805,10 @@ window.CATEGORIES = [
   {
     "id": "todos",
     "label": "Todos"
+  },
+  {
+    "id": "chas",
+    "label": "Chás"
   },
   {
     "id": "vitaminas",

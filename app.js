@@ -59,7 +59,7 @@
 
   var CAT_ICONS = {
     todos: "🌿", vitaminas: "💊", imunidade: "🛡️", coracao: "❤️",
-    figado: "🧬", energia: "⚡", peso: "⚖️", mulher: "🌸",
+    figado: "🧬", energia: "⚡", peso: "⚖️", mulher: "🌸", chas: "🍵",
     homem: "💪", digestao: "🌱", respiratorio: "🫁", outros: "✨"
   };
 
