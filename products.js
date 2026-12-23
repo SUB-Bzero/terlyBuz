@@ -57,7 +57,7 @@ window.PRODUCTS = [
   },
   {
     "id": "vitamina-e",
-    "image": "images/vitamina-e.jpg",
+    "image": "images/vitamina-e-user-reference.png?v=202612-vitamina-e-user-photo",
     "referenceImage": true,
     "name": "Vitamina E",
     "form": "Caixa",
@@ -348,7 +348,7 @@ window.PRODUCTS = [
   },
   {
     "id": "hepatsure",
-    "image": "https://cdn.shopify.com/s/files/1/0845/9052/6534/files/gw-hepatsure_0428b41a-f416-4580-959d-81c649ae5757.jpg?v=1797575040",
+    "image": "images/hepatsure-highres.png?v=202612-highres-capsule-images",
     "fallbackImage": "images/en-hepatsure.jpg",
     "referenceImage": true,
     "name": "Cápsulas HepatSure",
@@ -367,7 +367,7 @@ window.PRODUCTS = [
   },
   {
     "id": "jinpure",
-    "image": "images/jinpure-original.jpg",
+    "image": "images/jinpure-capsule-highres.png?v=202612-highres-capsule-images",
     "referenceImage": true,
     "name": "Cápsula JinPure",
     "form": "Cápsulas",
@@ -639,7 +639,7 @@ window.PRODUCTS = [
   },
   {
     "id": "aloe-vera",
-    "image": "images/aloe-vera.jpg",
+    "image": "images/aloe-vera-highres.png?v=202612-aloe-vera-reference",
     "name": "Cápsulas Aloé Vera",
     "form": "Cápsulas",
     "category": "digestao",
@@ -652,11 +652,12 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#1e6b3a",
-    "price": 18900
+    "price": 18900,
+    "referenceImage": true
   },
   {
     "id": "cha-in-cleansing",
-    "image": "images/cha-in-cleansing-user.jpg?v=202612-real-tea-refs",
+    "image": "images/cha-in-cleansing-highres.png?v=202612-new-tea-hires",
     "referenceImage": true,
     "name": "Chá In-Cleansing",
     "form": "Chá",
@@ -674,7 +675,7 @@ window.PRODUCTS = [
   },
   {
     "id": "cha-jinpure",
-    "image": "images/cha-jinpure-user.jpg?v=202612-jinpure-ref",
+    "image": "images/cha-jinpure-new-reference.png?v=202612-jinpure-photo",
     "referenceImage": true,
     "name": "Chá JinPure",
     "form": "Chá",
@@ -694,7 +695,7 @@ window.PRODUCTS = [
   },
   {
     "id": "cha-kuding-plus",
-    "image": "images/cha-kuding-plus-reference.jpg?v=202612-tea-collage",
+    "image": "images/cha-kuding-plus-highres.png?v=202612-user-hires",
     "referenceImage": true,
     "name": "Chá Kuding Plus",
     "form": "Chá",
@@ -712,7 +713,7 @@ window.PRODUCTS = [
   },
   {
     "id": "cha-lipid-care",
-    "image": "images/cha-lipid-care-user.jpg?v=202612-real-tea-refs",
+    "image": "images/cha-lipid-care-highres.png?v=202612-new-tea-hires",
     "referenceImage": true,
     "name": "Chá Lipid Care",
     "form": "Chá",
@@ -730,7 +731,7 @@ window.PRODUCTS = [
   },
   {
     "id": "cha-polen-pinheiro",
-    "image": "images/cha-polen-pinheiro-reference.jpg?v=202612-tea-collage",
+    "image": "images/cha-polen-pinheiro-highres.png?v=202612-user-hires",
     "referenceImage": true,
     "name": "Chá de Pólen de Pinheiro",
     "form": "Chá",
@@ -766,7 +767,7 @@ window.PRODUCTS = [
   },
   {
     "id": "cha-clear-lung",
-    "image": "images/cha-clear-lung-reference.jpg?v=202612-tea-collage",
+    "image": "images/cha-clear-lung-highres.png?v=202612-user-hires",
     "referenceImage": true,
     "name": "Chá Clear Lung",
     "form": "Chá",
@@ -784,7 +785,7 @@ window.PRODUCTS = [
   },
   {
     "id": "cha-breast-care",
-    "image": "images/cha-breast-care-reference.jpg?v=202612-real-tea-refs",
+    "image": "images/cha-breast-care-highres.png?v=202612-user-hires",
     "referenceImage": true,
     "name": "Chá Breast Care",
     "form": "Chá",
@@ -799,6 +800,24 @@ window.PRODUCTS = [
     "badge": null,
     "color": "#628f45",
     "price": 13500
+  },
+  {
+    "id": "cha-balsam-pear",
+    "image": "images/cha-balsam-pear-reference.png?v=202612-balsam-photo",
+    "referenceImage": true,
+    "name": "Chá Balsam Pear",
+    "form": "Chá",
+    "category": "chas",
+    "spec": "2 g × 20 saquetas",
+    "ingredients": "Consulte a embalagem para a lista completa de ingredientes.",
+    "overview": "Chá Balsam Pear da Green World. Apresentação indicada na folha de preços: 2 g × 20 saquetas.",
+    "benefits": [],
+    "usage": [
+      "Prepare e utilize conforme as instruções da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#a94c3a",
+    "price": 11700
   },
   {
     "id": "zinco-criancas",
