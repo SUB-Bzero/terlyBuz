@@ -60,7 +60,7 @@
   var CAT_ICONS = {
     todos: "🌿", vitaminas: "💊", imunidade: "🛡️", coracao: "❤️",
     figado: "🧬", energia: "⚡", peso: "⚖️", mulher: "🌸", chas: "🍵",
-    homem: "💪", digestao: "🌱", respiratorio: "🫁", outros: "✨"
+    homem: "💪", digestao: "🌱", respiratorio: "🫁", outros: "✨", pacotes: "📦"
   };
 
   function bottleSVG(color, big) {
