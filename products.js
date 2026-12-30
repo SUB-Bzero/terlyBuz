@@ -279,7 +279,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Cápsulas de Tonificação de Rins (Homem)",
     "form": "Cápsulas",
-    "category": "ossos-articulacoes",
+    "category": "homem",
     "spec": "500 mg × 100 cápsulas",
     "ingredients": "Rizoma Dioscórea, frutos lycii, radix et rizoma ginseng, córtex cinnamomi, sêmen euryales, concha ostreae, flos chrysanthemi",
     "overview": "Cápsulas de Tonificação de Rins (Homem) da Green World. Apresentação indicada: 500 mg × 100 cápsulas. A composição indicada no catálogo inclui Rizoma Dioscórea, frutos lycii, radix et rizoma ginseng.",
@@ -353,7 +353,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Cápsulas HepatSure",
     "form": "Cápsulas",
-    "category": "ossos-articulacoes",
+    "category": "figado",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Sibilina, schisandra chinensis, extrato de radix et rizoma Salviae miltiorrhizae, extrato de radix et rizoma glycyrrhizae, extrato de radix bupleuri",
     "overview": "Cápsulas HepatSure da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Sibilina, schisandra chinensis, extrato de radix et rizoma Salviae miltiorrhizae.",
@@ -363,7 +363,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#a83232",
-    "price": 23500
+    "price": 23400
   },
   {
     "id": "jinpure",
@@ -371,7 +371,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Cápsula JinPure",
     "form": "Cápsulas",
-    "category": "peso",
+    "category": "figado",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Extrato de Frutas Forsythiae, Extrato de Flor Lonicera, Extrato de Folha de Perilla, Extrato de Semente Amarga Armênia, Extrato de Semente de Ginkgo, Extrato de Fritillaria, Extrato de Erva Taraxaci, Extrato de Erva Houttuynia, Extrato de Erva Mosle, Raiz e Extrato de Rhizoma Rhodiolae Rhodicola, Ervas de Hortelã, Óleo de Ervas Moslae",
     "overview": "Cápsula JinPure da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Extrato de Frutas Forsythiae, Extrato de Flor Lonicera, Extrato de Folha de Perilla.",
@@ -389,7 +389,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Cápsulas Ginkgo Biloba",
     "form": "Cápsulas",
-    "category": "coracao",
+    "category": "homem",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Extrato de Ginkgo Biloba, pó de radiz astragali",
     "overview": "Cápsulas Ginkgo Biloba da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Extrato de Ginkgo Biloba, pó de radiz astragali.",
@@ -399,7 +399,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#3d7a2e",
-    "price": 20900
+    "price": 20280
   },
   {
     "id": "ginseng-rhs",
@@ -478,7 +478,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Cápsulas de Óleo de Alho",
     "form": "Cápsulas",
-    "category": "coracao",
+    "category": "figado",
     "spec": "350 mg × 60 cápsulas",
     "ingredients": "Óleo de Alho",
     "overview": "Cápsulas de Óleo de Alho da Green World. Apresentação indicada: 350 mg × 60 cápsulas. A composição indicada no catálogo inclui Óleo de Alho.",
@@ -533,7 +533,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Cápsulas Cordyceps Plus",
     "form": "Cápsulas",
-    "category": "imunidade",
+    "category": "homem",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Cordyceps sinensis mycelium e extrato de ginseng vermelho",
     "overview": "Cápsulas Cordyceps Plus da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Cordyceps sinensis mycelium e extrato de ginseng vermelho.",
@@ -642,7 +642,7 @@ window.PRODUCTS = [
     "image": "images/aloe-vera-highres.png?v=202612-aloe-vera-reference",
     "name": "Cápsulas Aloé Vera",
     "form": "Cápsulas",
-    "category": "digestao",
+    "category": "figado",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Pó de aloé vera, extrato de semente de uva e vitamina E",
     "overview": "Cápsulas Aloé Vera da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Pó de aloé vera, extrato de semente de uva e vitamina E.",
@@ -661,7 +661,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Chá In-Cleansing",
     "form": "Chá",
-    "category": "chas",
+    "category": "figado",
     "spec": "4 g × 16 saquetas",
     "ingredients": "Consulte a embalagem.",
     "overview": "Chá In-Cleansing da Green World. Apresentação indicada: 2,5 g × 20 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
@@ -679,7 +679,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Chá JinPure",
     "form": "Chá",
-    "category": "chas",
+    "category": "figado",
     "spec": "3,5 g × 16 saquetas",
     "ingredients": "Flores de madressilva (Lonicera), erva-dente-de-leão, Houttuynia cordata, beldroega, fruto de forsítia, caroço de damasco e chá verde.",
     "overview": "Chá de ervas JinPure Green World. A composição e a preparação desta ficha foram transcritas do material fornecido.",
@@ -699,7 +699,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Chá Kuding Plus",
     "form": "Chá",
-    "category": "ossos-articulacoes",
+    "category": "figado",
     "spec": "2,5 g × 20 saquetas",
     "ingredients": "Consulte a embalagem.",
     "overview": "Chá Kuding Plus da Green World. Apresentação indicada: 2,5 g × 20 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
@@ -763,7 +763,7 @@ window.PRODUCTS = [
     ],
     "badge": null,
     "color": "#76515e",
-    "price": 11000
+    "price": 10800
   },
   {
     "id": "cha-clear-lung",
@@ -771,7 +771,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Chá Clear Lung",
     "form": "Chá",
-    "category": "chas",
+    "category": "figado",
     "spec": "2 g × 20 saquetas",
     "ingredients": "Consulte a embalagem.",
     "overview": "Chá Clear Lung da Green World. Apresentação indicada: 4 g × 16 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
@@ -928,6 +928,43 @@ window.PRODUCTS = [
     "color": "#435474",
     "price": null,
     "comingSoon": true
+  },
+  {
+    "id": "oleo-peixe",
+    "image": "images/oleo-peixe-green-world-reference.jpg?v=202612-liver-list",
+    "referenceImage": true,
+    "name": "Cápsulas de Óleo de Peixe de Águas Profundas",
+    "form": "Cápsulas",
+    "category": "figado",
+    "spec": "1000 mg × 100 cápsulas",
+    "ingredients": "Óleo de peixe. Consulte a embalagem para a composição completa.",
+    "overview": "Óleo de Peixe de Águas Profundas da Green World. Apresentação lida na embalagem: 1000 mg × 100 cápsulas.",
+    "benefits": [],
+    "usage": [
+      "Leia as indicações e advertências da embalagem. Em caso de dúvida, consulte um profissional de saúde."
+    ],
+    "badge": null,
+    "color": "#356b86",
+    "price": 22500
+  },
+  {
+    "id": "pacote-ear-care",
+    "image": "images/package-ear-care-reference.png?v=202612-ear-care-package",
+    "referenceImage": true,
+    "name": "Pacote de Cuidados Auditivos",
+    "form": "Pacote",
+    "category": "pacotes",
+    "spec": "Composição e quantidades a confirmar",
+    "ingredients": "Ginkgo Biloba, Deep Sea Fish Oil, Super Nutrição de Mirtilo e Spirulina Plus, conforme imagem de referência; confirmar os produtos e quantidades incluídos.",
+    "overview": "Pacote apresentado na imagem enviada. Preço e disponibilidade em Angola ainda por confirmar.",
+    "benefits": [],
+    "usage": [
+      "Consulte as instruções individuais dos produtos quando o pacote estiver disponível."
+    ],
+    "badge": null,
+    "color": "#397345",
+    "price": null,
+    "comingSoon": true
   }
 ];
 
@@ -987,5 +1024,9 @@ window.CATEGORIES = [
   {
     "id": "outros",
     "label": "Outros"
+  },
+  {
+    "id": "pacotes",
+    "label": "Pacotes"
   }
 ];
