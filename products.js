@@ -968,21 +968,21 @@ window.PRODUCTS = [
   },
   {
     "id": "slimming-capsule",
-    "imageUnavailable": true,
-    "referenceImage": false,
+    "referenceImage": true,
     "name": "Cápsulas Slimming",
     "form": "Cápsulas",
     "category": "peso",
     "spec": "",
-    "ingredients": "A confirmar quando a embalagem ou ficha técnica estiver disponível.",
-    "overview": "Produto apresentado como Slimming Capsule na tabela de preços enviada. O preço de venda indicado é Kz 25.200; composição e apresentação por confirmar.",
+    "ingredients": "Composição a confirmar.",
+    "overview": "Cápsulas Slimming da Green World. As especificações da embalagem não foram consideradas; confirme a apresentação e a composição antes de comprar.",
     "benefits": [],
     "usage": [
       "Consulte a embalagem do produto para instruções e advertências."
     ],
     "badge": null,
     "color": "#398052",
-    "price": 25200
+    "price": 25200,
+    "image": "images/slimming-capsule-user-reference.png?v=202612-slimming-photo"
   }
 ];
 
