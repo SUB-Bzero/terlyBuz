@@ -7,7 +7,7 @@ window.PRODUCTS = [
     "illustrative": true,
     "name": "Comprimidos de Zinco (Adultos)",
     "form": "Comprimidos",
-    "category": "vitaminas",
+    "category": "ossos-articulacoes",
     "spec": "1000 mg × 60 comprimidos",
     "ingredients": "Lactato de zinco",
     "overview": "Comprimidos de Zinco (Adultos) da Green World. Apresentação indicada: 1000 mg × 60 comprimidos. A composição indicada no catálogo inclui Lactato de zinco.",
@@ -275,11 +275,11 @@ window.PRODUCTS = [
   },
   {
     "id": "rins-homem",
-    "image": "images/rins-homem-original.jpg",
+    "image": "images/ossos-kidney-tonifying-reference.png?v=202612-bones-set",
     "referenceImage": true,
     "name": "Cápsulas de Tonificação de Rins (Homem)",
     "form": "Cápsulas",
-    "category": "homem",
+    "category": "ossos-articulacoes",
     "spec": "500 mg × 100 cápsulas",
     "ingredients": "Rizoma Dioscórea, frutos lycii, radix et rizoma ginseng, córtex cinnamomi, sêmen euryales, concha ostreae, flos chrysanthemi",
     "overview": "Cápsulas de Tonificação de Rins (Homem) da Green World. Apresentação indicada: 500 mg × 100 cápsulas. A composição indicada no catálogo inclui Rizoma Dioscórea, frutos lycii, radix et rizoma ginseng.",
@@ -297,7 +297,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Cápsulas de Tonificação de Rins (Mulheres)",
     "form": "Cápsulas",
-    "category": "mulher",
+    "category": "ossos-articulacoes",
     "spec": "500 mg × 100 cápsulas",
     "ingredients": "Extrato de Frutos Ligustro Lucid, Extrato de Radix Angelicae Sinensis, Extrato de Bulbus Lilii, Extrato de Sêmen Persicae, Extrato de Frutos Mori, Extrato de Radix Codonopsis",
     "overview": "Cápsulas de Tonificação de Rins (Mulheres) da Green World. Apresentação indicada: 500 mg × 100 cápsulas. A composição indicada no catálogo inclui Extrato de Frutos Ligustro Lucid, Extrato de Radix Angelicae Sinensis, Extrato de Bulbus Lilii.",
@@ -348,12 +348,12 @@ window.PRODUCTS = [
   },
   {
     "id": "hepatsure",
-    "image": "images/hepatsure-highres.png?v=202612-highres-capsule-images",
+    "image": "images/ossos-hepatsure-reference.png?v=202612-bones-set",
     "fallbackImage": "images/en-hepatsure.jpg",
     "referenceImage": true,
     "name": "Cápsulas HepatSure",
     "form": "Cápsulas",
-    "category": "peso",
+    "category": "ossos-articulacoes",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Sibilina, schisandra chinensis, extrato de radix et rizoma Salviae miltiorrhizae, extrato de radix et rizoma glycyrrhizae, extrato de radix bupleuri",
     "overview": "Cápsulas HepatSure da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Sibilina, schisandra chinensis, extrato de radix et rizoma Salviae miltiorrhizae.",
@@ -511,11 +511,11 @@ window.PRODUCTS = [
   },
   {
     "id": "po-medula",
-    "image": "images/po-medula-original.jpg",
+    "image": "images/ossos-bone-marrow-reference.png?v=202612-bones-set",
     "referenceImage": true,
     "name": "Pó Composto de Medula",
     "form": "Pó",
-    "category": "outros",
+    "category": "ossos-articulacoes",
     "spec": "24 saquetas / embalagem",
     "ingredients": "Proteína de amendoim, milho, arroz, proteína de soja, cálcio, lecitina de soja, pó de medula e ginseng",
     "overview": "Pó Composto de Medula da Green World. Apresentação indicada: 15 g por saqueta. A composição indicada no catálogo inclui Proteína de amendoim, milho, arroz.",
@@ -547,11 +547,11 @@ window.PRODUCTS = [
   },
   {
     "id": "calcio-capsulas",
-    "image": "images/calcio-capsulas-green-world-reference.png?v=202612-calcium-photo",
+    "image": "images/ossos-calcium-reference.png?v=202612-bones-set",
     "referenceImage": true,
     "name": "Cálcio em Cápsulas",
     "form": "Cápsulas",
-    "category": "vitaminas",
+    "category": "ossos-articulacoes",
     "spec": "1000 mg × 100 cápsulas",
     "ingredients": "Carbonato de cálcio, vitamina D e óleo de soja",
     "overview": "Cálcio em Cápsulas da Green World. Apresentação indicada: 1000 mg × 100 cápsulas. A composição indicada no catálogo inclui Carbonato de cálcio, vitamina D e óleo de soja.",
@@ -695,11 +695,11 @@ window.PRODUCTS = [
   },
   {
     "id": "cha-kuding-plus",
-    "image": "images/cha-kuding-plus-highres.png?v=202612-user-hires",
+    "image": "images/ossos-kuding-tea-reference.png?v=202612-bones-set",
     "referenceImage": true,
     "name": "Chá Kuding Plus",
     "form": "Chá",
-    "category": "chas",
+    "category": "ossos-articulacoes",
     "spec": "2,5 g × 20 saquetas",
     "ingredients": "Consulte a embalagem.",
     "overview": "Chá Kuding Plus da Green World. Apresentação indicada: 2,5 g × 20 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
@@ -857,11 +857,11 @@ window.PRODUCTS = [
   },
   {
     "id": "super-nutricao-mirtilo",
-    "image": "images/super-nutricao-mirtilo-original.jpg",
+    "image": "images/ossos-super-nutrition-reference.png?v=202612-bones-set",
     "referenceImage": true,
     "name": "Super Nutrição de Mirtilo",
     "form": "Bebida sólida",
-    "category": "outros",
+    "category": "ossos-articulacoes",
     "spec": "20 g por saqueta; 300 g por lata",
     "ingredients": "Consulte a embalagem.",
     "overview": "Super Nutrição de Mirtilo da Green World. Apresentação indicada: 20 g por saqueta; 300 g por lata. Consulte a embalagem para conhecer a composição e as indicações.",
@@ -890,6 +890,44 @@ window.PRODUCTS = [
     "badge": null,
     "color": "#1f7a3a",
     "price": 19800
+  },
+  {
+    "id": "joint-health-capsules",
+    "image": "images/ossos-joint-health-reference.png?v=202612-bones-set",
+    "referenceImage": true,
+    "name": "Cápsulas Joint Health",
+    "form": "Cápsulas",
+    "category": "ossos-articulacoes",
+    "spec": "",
+    "ingredients": "Consulte a embalagem quando o produto estiver disponível.",
+    "overview": "Produto adicionado à categoria Saúde Óssea & Articular. Disponibilidade e preço em Angola serão informados posteriormente.",
+    "benefits": [],
+    "usage": [
+      "Consulte a embalagem quando o produto estiver disponível."
+    ],
+    "badge": null,
+    "color": "#45577a",
+    "price": null,
+    "comingSoon": true
+  },
+  {
+    "id": "zinco-capsulas",
+    "image": "images/ossos-zinc-capsules-reference.png?v=202612-bones-set",
+    "referenceImage": true,
+    "name": "Cápsulas de Zinco",
+    "form": "Cápsulas",
+    "category": "ossos-articulacoes",
+    "spec": "",
+    "ingredients": "Consulte a embalagem quando o produto estiver disponível.",
+    "overview": "Produto ainda sem preço confirmado para Angola. Preço e detalhes serão informados posteriormente.",
+    "benefits": [],
+    "usage": [
+      "Consulte a embalagem quando o produto estiver disponível."
+    ],
+    "badge": null,
+    "color": "#435474",
+    "price": null,
+    "comingSoon": true
   }
 ];
 
@@ -901,6 +939,10 @@ window.CATEGORIES = [
   {
     "id": "chas",
     "label": "Chás"
+  },
+  {
+    "id": "ossos-articulacoes",
+    "label": "Saúde Óssea & Articular"
   },
   {
     "id": "vitaminas",
