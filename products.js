@@ -97,7 +97,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Cápsulas Spirulina Plus",
     "form": "Cápsulas",
-    "category": "imunidade",
+    "category": "peso",
     "spec": "500 mg × 60 cápsulas",
     "ingredients": "Spirulina em pó, extrato de radix et rizoma ginseng rubra, carbonato de cálcio moído",
     "overview": "Cápsulas Spirulina Plus da Green World. Apresentação indicada: 500 mg × 60 cápsulas. A composição indicada no catálogo inclui Spirulina em pó, extrato de radix et rizoma ginseng rubra, carbonato de cálcio moído.",
@@ -717,7 +717,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Chá Lipid Care",
     "form": "Chá",
-    "category": "chas",
+    "category": "peso",
     "spec": "2 g × 20 saquetas",
     "ingredients": "Consulte a embalagem.",
     "overview": "Chá Lipid Care da Green World. Apresentação indicada: 2 g × 20 saquetas. Consulte a embalagem para conhecer a composição e as indicações.",
@@ -753,7 +753,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Chá Pro-Slim",
     "form": "Chá",
-    "category": "chas",
+    "category": "peso",
     "spec": "4 g × 16 saquetas",
     "ingredients": "Folium Nelumbinis, Semen Cassiae, Semen Raphani, Flos Aurantii e extrato de pólen de pinheiro.",
     "overview": "Chá Pro-Slim da Green World. Apresentação indicada na folha de preços: 4 g × 16 saquetas.",
@@ -935,7 +935,7 @@ window.PRODUCTS = [
     "referenceImage": true,
     "name": "Cápsulas de Óleo de Peixe de Águas Profundas",
     "form": "Cápsulas",
-    "category": "figado",
+    "category": "peso",
     "spec": "1000 mg × 100 cápsulas",
     "ingredients": "Óleo de peixe. Consulte a embalagem para a composição completa.",
     "overview": "Óleo de Peixe de Águas Profundas da Green World. Apresentação lida na embalagem: 1000 mg × 100 cápsulas.",
@@ -965,6 +965,24 @@ window.PRODUCTS = [
     "color": "#397345",
     "price": null,
     "comingSoon": true
+  },
+  {
+    "id": "slimming-capsule",
+    "imageUnavailable": true,
+    "referenceImage": false,
+    "name": "Cápsulas Slimming",
+    "form": "Cápsulas",
+    "category": "peso",
+    "spec": "",
+    "ingredients": "A confirmar quando a embalagem ou ficha técnica estiver disponível.",
+    "overview": "Produto apresentado como Slimming Capsule na tabela de preços enviada. O preço de venda indicado é Kz 25.200; composição e apresentação por confirmar.",
+    "benefits": [],
+    "usage": [
+      "Consulte a embalagem do produto para instruções e advertências."
+    ],
+    "badge": null,
+    "color": "#398052",
+    "price": 25200
   }
 ];
 
